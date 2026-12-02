@@ -1,0 +1,401 @@
+email,firstname,lastname,company,country,lifecyclestage,c360_plan,c360_mrr,c360_contract_end,c360_segment,c360_marketing_optin,c360_days_since_active
+tobias.fuchs17@muenchen.com,Tobias,Fuchs,München Data,DE,customer,Enterprise,449.1,2026-05-11,Churned – win back,0,
+leon.moser70@berlin.com,Leon,Moser,Berlin Apps,DE,customer,Starter,39.2,2026-12-20,Active customer,1,5.0
+julia.fuchs385@donau.com,Julia,Fuchs,Donau Digital,AT,lead,,0.0,,Nurture lead,1,
+paul.fischer360@hamburg.com,Paul,Fischer,Hamburg Shop,AT,lead,Starter,49.0,2026-09-01,Churned – win back,1,
+laura.schmid361@salzburg.com,Laura,Schmid,Salzburg Media,AT,lead,Business,149.0,2026-04-26,Churned – win back,1,
+lena.wagner339@kaernten.com,Lena,Wagner,Kärnten Foods,AT,lead,Starter,49.0,2027-06-28,Active customer,0,3.0
+lukas.mueller76@alpina.com,Lukas,Müller,Alpina GmbH,,customer,Starter,49.0,2027-05-17,At risk (inactive),1,
+marie.hofer370@zuerich.com,Marie,Hofer,Zürich Finance,CH,marketingqualifiedlead,,0.0,,Hot lead,1,
+paul.fischer156@tirol.com,Paul,Fischer,Tirol Retail,AT,marketingqualifiedlead,,0.0,,Hot lead,0,
+lena.hofer287@wiener.com,Lena,Hofer,Wiener Logistik,AT,opportunity,,0.0,,Hot lead,1,6.0
+mia.fuchs364@muenchen.com,Mia,Fuchs,München Data,DE,lead,Enterprise,499.0,2028-08-25,VIP,1,6.0
+elias.moser399@kaernten.com,Elias,Moser,Kärnten Foods,AT,customer,,0.0,,Nurture lead,1,
+hannah.mueller336@berlin.com,Hannah,Müller,Berlin Apps,DE,customer,Business,134.1,2026-02-18,Churned – win back,0,
+max.mueller390@wiener.com,Max,Müller,Wiener Logistik,AT,subscriber,,0.0,,Nurture lead,1,
+paul.steiner358@donau.com,Paul,Steiner,Donau Digital,AT,opportunity,,0.0,,Hot lead,1,
+emma.gruber51@muenchen.com,Emma,Gruber,München Data,DE,lead,Business,149.0,2027-07-26,Active customer,1,20.0
+elias.weber311@zuerich.com,Elias,Weber,Zürich Finance,CH,opportunity,Starter,49.0,2026-06-15,Churned – win back,1,
+paul.moser49@wiener.com,Paul,Moser,Wiener Logistik,,customer,,0.0,,Nurture lead,0,
+hannah.hofer356@kaernten.com,Hannah,Hofer,Kärnten Foods,AT,opportunity,Starter,49.0,2027-02-19,Churned – win back,0,
+david.fuchs131@berlin.com,David,Fuchs,Berlin Apps,DE,marketingqualifiedlead,Enterprise,499.0,2027-02-24,VIP,1,
+sarah.fischer375@wiener.com,Sarah,Fischer,Wiener Logistik,AT,subscriber,,0.0,,Nurture lead,1,
+max.fuchs227@donau.com,Max,Fuchs,Donau Digital,AT,lead,,0.0,,Nurture lead,1,34.0
+david.pichler319@kaernten.com,David,Pichler,Kärnten Foods,AT,marketingqualifiedlead,,0.0,,Hot lead,0,
+laura.weber378@salzburg.com,Laura,Weber,Salzburg Media,AT,customer,Starter,49.0,2028-05-22,Active customer,0,3.0
+lena.leitner270@donau.com,Lena,Leitner,Donau Digital,AT,customer,Starter,49.0,2028-08-03,At risk (inactive),0,
+sarah.mueller307@linz.com,Sarah,Müller,Linz Software,AT,opportunity,Business,134.1,2027-07-26,Active customer,1,16.0
+david.schmid290@hamburg.com,David,Schmid,Hamburg Shop,DE,lead,Starter,49.0,2028-07-12,Active customer,0,1.0
+sophie.fischer100@zuerich.com,Sophie,Fischer,Zürich Finance,CH,lead,,0.0,,Nurture lead,0,
+lukas.huber391@salzburg.com,Lukas,Huber,Salzburg Media,AT,marketingqualifiedlead,,0.0,,Hot lead,0,
+lukas.mayer170@kaernten.com,Lukas,Mayer,Kärnten Foods,AT,customer,Business,149.0,2027-07-21,Active customer,0,11.0
+paul.schmid283@donau.com,Paul,Schmid,Donau Digital,AT,customer,,0.0,,Nurture lead,0,
+david.mayer363@linz.com,David,Mayer,Linz Software,AT,marketingqualifiedlead,,0.0,,Hot lead,1,
+max.mayer198@kaernten.com,Max,Mayer,Kärnten Foods,AT,marketingqualifiedlead,,0.0,,Hot lead,0,17.0
+lukas.berger68@donau.com,Lukas,Berger,Donau Digital,AT,lead,Enterprise,499.0,2027-02-10,VIP,0,
+lena.pichler57@zuerich.com,Lena,Pichler,Zürich Finance,CH,lead,,0.0,,Nurture lead,1,
+paul.leitner289@kaernten.com,Paul,Leitner,Kärnten Foods,AT,customer,Enterprise,499.0,2027-01-07,VIP,0,16.0
+noah.mayer178@donau.com,Noah,Mayer,Donau Digital,AT,customer,,0.0,,Nurture lead,1,
+mia.gruber296@zuerich.com,Mia,Gruber,Zürich Finance,AT,customer,,0.0,,Nurture lead,1,
+emma.berger228@alpina.com,Emma,Berger,Alpina GmbH,AT,lead,,0.0,,Nurture lead,1,64.0
+david.eder137@alpina.com,David,Eder,Alpina GmbH,AT,subscriber,,0.0,,Nurture lead,0,
+hannah.weber314@donau.com,Hannah,Weber,Donau Digital,AT,lead,,0.0,,Nurture lead,1,
+paul.leitner365@alpina.com,Paul,Leitner,Alpina GmbH,AT,marketingqualifiedlead,Starter,49.0,2026-03-28,Churned – win back,1,15.0
+noah.eder342@tirol.com,Noah,Eder,Tirol Retail,,subscriber,Business,149.0,2026-04-19,Churned – win back,0,
+tobias.mueller219@wiener.com,Tobias,Müller,Wiener Logistik,AT,customer,Starter,49.0,2028-01-01,Active customer,0,26.0
+jonas.mueller318@kaernten.com,Jonas,Müller,Kärnten Foods,AT,customer,,0.0,,Nurture lead,0,
+noah.mayer27@zuerich.com,Noah,Mayer,Zürich Finance,CH,lead,,0.0,,Nurture lead,0,
+leon.weber245@kaernten.com,Leon,Weber,Kärnten Foods,AT,marketingqualifiedlead,,0.0,,Hot lead,0,
+emma.steiner94@alpina.com,Emma,Steiner,Alpina GmbH,AT,opportunity,,0.0,,Hot lead,0,
+max.huber332@tirol.com,Max,Huber,Tirol Retail,AT,lead,Starter,49.0,2028-04-26,Churned – win back,0,15.0
+jonas.fischer243@kaernten.com,Jonas,Fischer,Kärnten Foods,AT,marketingqualifiedlead,,0.0,,Hot lead,1,1.0
+hannah.gruber337@hamburg.com,Hannah,Gruber,Hamburg Shop,DE,customer,Starter,49.0,2026-04-27,Churned – win back,0,
+leon.huber343@muenchen.com,Leon,Huber,München Data,DE,customer,,0.0,,Nurture lead,1,
+noah.gruber161@salzburg.com,Noah,Gruber,Salzburg Media,AT,customer,,0.0,,Nurture lead,0,
+noah.hofer35@hamburg.com,Noah,Hofer,Hamburg Shop,DE,opportunity,Business,149.0,2027-07-18,At risk (inactive),1,
+marie.schmid217@hamburg.com,Marie,Schmid,Hamburg Shop,DE,customer,Enterprise,449.1,2026-02-20,Churned – win back,1,
+mia.mayer98@muenchen.com,Mia,Mayer,München Data,DE,marketingqualifiedlead,,0.0,,Hot lead,0,
+noah.berger251@tirol.com,Noah,Berger,Tirol Retail,AT,customer,Enterprise,499.0,2027-08-28,VIP,1,
+mia.pichler127@linz.com,Mia,Pichler,Linz Software,AT,customer,Starter,44.1,2027-11-27,Active customer,1,6.0
+lukas.fuchs373@hamburg.com,Lukas,Fuchs,Hamburg Shop,DE,customer,,0.0,,Nurture lead,0,
+marie.eder141@tirol.com,Marie,Eder,Tirol Retail,AT,lead,Enterprise,499.0,2026-12-26,VIP,1,17.0
+lena.fischer338@zuerich.com,Lena,Fischer,Zürich Finance,CH,customer,,0.0,,Nurture lead,1,2.0
+paul.moser162@linz.com,Paul,Moser,Linz Software,AT,lead,Starter,44.1,2026-08-25,Churned – win back,0,8.0
+emma.gruber7@berlin.com,Emma,Gruber,Berlin Apps,DE,marketingqualifiedlead,,0.0,,Hot lead,1,
+tobias.gruber203@linz.com,Tobias,Gruber,Linz Software,AT,lead,,0.0,,Nurture lead,1,
+sophie.mayer109@tirol.com,Sophie,Mayer,Tirol Retail,AT,customer,,0.0,,Nurture lead,0,
+noah.fischer395@muenchen.com,Noah,Fischer,München Data,DE,customer,Enterprise,499.0,2027-04-10,VIP,1,
+lukas.fuchs226@berlin.com,Lukas,Fuchs,Berlin Apps,DE,customer,Enterprise,499.0,2026-07-02,Churned – win back,1,
+leon.mayer185@salzburg.com,Leon,Mayer,Salzburg Media,AT,customer,,0.0,,Nurture lead,1,10.0
+leon.eder333@linz.com,Leon,Eder,Linz Software,AT,subscriber,Starter,49.0,2027-02-14,At risk (inactive),1,
+julia.mueller13@tirol.com,Julia,Müller,Tirol Retail,AT,customer,,0.0,,Nurture lead,1,
+marie.mayer130@zuerich.com,Marie,Mayer,Zürich Finance,CH,lead,,0.0,,Nurture lead,1,
+laura.steiner123@hamburg.com,Laura,Steiner,Hamburg Shop,DE,marketingqualifiedlead,Starter,49.0,2026-08-03,Churned – win back,0,
+marie.pichler376@berlin.com,Marie,Pichler,Berlin Apps,DE,marketingqualifiedlead,,0.0,,Hot lead,1,
+lukas.wagner120@zuerich.com,Lukas,Wagner,Zürich Finance,CH,subscriber,,0.0,,Nurture lead,0,17.0
+felix.fischer40@muenchen.com,Felix,Fischer,München Data,DE,subscriber,Business,149.0,2026-09-02,Churned – win back,1,15.0
+tobias.fischer181@berlin.com,Tobias,Fischer,Berlin Apps,DE,subscriber,Starter,49.0,2026-06-03,Churned – win back,1,
+hannah.weber328@tirol.com,Hannah,Weber,Tirol Retail,AT,customer,,0.0,,Nurture lead,0,
+tobias.berger387@muenchen.com,Tobias,Berger,München Data,DE,lead,,0.0,,Nurture lead,0,
+noah.schmid193@linz.com,Noah,Schmid,Linz Software,AT,lead,,0.0,,Nurture lead,0,
+david.mueller115@hamburg.com,David,Müller,Hamburg Shop,DE,lead,,0.0,,Nurture lead,1,
+mia.huber367@muenchen.com,Mia,Huber,München Data,DE,customer,,0.0,,Nurture lead,1,1.0
+felix.hofer232@muenchen.com,Felix,Hofer,München Data,DE,subscriber,,0.0,,Nurture lead,0,
+marie.wagner223@muenchen.com,Marie,Wagner,München Data,DE,customer,Starter,39.2,2027-11-09,Churned – win back,0,
+max.wagner153@zuerich.com,Max,Wagner,Zürich Finance,CH,marketingqualifiedlead,Enterprise,499.0,2028-09-20,VIP,0,
+paul.mueller225@muenchen.com,Paul,Müller,München Data,DE,customer,,0.0,,Nurture lead,1,
+jonas.eder190@hamburg.com,Jonas,Eder,Hamburg Shop,DE,lead,Starter,44.1,2027-03-08,Active customer,1,0.0
+laura.gruber357@kaernten.com,Laura,Gruber,Kärnten Foods,AT,customer,,0.0,,Nurture lead,1,
+jonas.weber386@alpina.com,Jonas,Weber,Alpina GmbH,AT,lead,Starter,49.0,2026-07-12,Churned – win back,1,
+lena.berger335@donau.com,Lena,Berger,Donau Digital,AT,opportunity,Business,149.0,2026-06-21,Churned – win back,0,
+max.mayer272@berlin.com,Max,Mayer,Berlin Apps,AT,customer,,0.0,,Nurture lead,0,
+marie.pichler323@donau.com,Marie,Pichler,Donau Digital,AT,subscriber,,0.0,,Nurture lead,1,
+noah.weber233@kaernten.com,Noah,Weber,Kärnten Foods,AT,marketingqualifiedlead,,0.0,,Hot lead,1,35.0
+tobias.schmid42@berlin.com,Tobias,Schmid,Berlin Apps,AT,opportunity,Starter,49.0,2027-09-28,Active customer,1,2.0
+julia.eder222@hamburg.com,Julia,Eder,Hamburg Shop,DE,customer,,0.0,,Nurture lead,0,
+laura.weber119@salzburg.com,Laura,Weber,Salzburg Media,AT,opportunity,Business,149.0,2026-11-21,Active customer,1,15.0
+hannah.pichler231@linz.com,Hannah,Pichler,Linz Software,AT,customer,,0.0,,Nurture lead,1,
+lukas.fischer151@alpina.com,Lukas,Fischer,Alpina GmbH,AT,opportunity,,0.0,,Hot lead,1,43.0
+elias.leitner197@linz.com,Elias,Leitner,Linz Software,AT,customer,Business,119.2,2026-02-04,Churned – win back,1,13.0
+laura.schmid21@zuerich.com,Laura,Schmid,Zürich Finance,CH,marketingqualifiedlead,,0.0,,Hot lead,0,
+lukas.mueller39@wiener.com,Lukas,Müller,Wiener Logistik,AT,lead,,0.0,,Nurture lead,1,
+paul.leitner326@muenchen.com,Paul,Leitner,München Data,DE,marketingqualifiedlead,Business,149.0,2027-10-07,Active customer,0,5.0
+hannah.mayer236@kaernten.com,Hannah,Mayer,Kärnten Foods,AT,lead,Starter,44.1,2028-07-03,At risk (inactive),1,
+noah.schmid79@wiener.com,Noah,Schmid,Wiener Logistik,AT,lead,Starter,49.0,2027-09-30,Active customer,0,17.0
+max.fuchs230@zuerich.com,Max,Fuchs,Zürich Finance,CH,lead,,0.0,,Nurture lead,1,
+mia.weber327@wiener.com,Mia,Weber,Wiener Logistik,AT,lead,,0.0,,Nurture lead,1,
+sarah.moser330@hamburg.com,Sarah,Moser,Hamburg Shop,DE,opportunity,Business,149.0,2027-09-05,Active customer,1,2.0
+julia.schmid273@kaernten.com,Julia,Schmid,Kärnten Foods,AT,marketingqualifiedlead,,0.0,,Hot lead,1,
+hannah.fuchs359@muenchen.com,Hannah,Fuchs,München Data,AT,lead,,0.0,,Nurture lead,1,
+sarah.mueller45@salzburg.com,Sarah,Müller,Salzburg Media,AT,customer,Starter,49.0,2028-01-04,At risk (inactive),0,50.0
+david.fuchs53@salzburg.com,David,Fuchs,Salzburg Media,AT,marketingqualifiedlead,,0.0,,Hot lead,1,30.0
+jonas.eder331@graz.com,Jonas,Eder,Graz Tech,AT,lead,,0.0,,Nurture lead,0,17.0
+lukas.moser194@linz.com,Lukas,Moser,Linz Software,AT,lead,Starter,49.0,2028-06-18,At risk (inactive),1,55.0
+jonas.mueller224@hamburg.com,Jonas,Müller,Hamburg Shop,DE,lead,Starter,49.0,2027-02-18,Active customer,1,4.0
+paul.mueller220@muenchen.com,Paul,Müller,München Data,DE,marketingqualifiedlead,Starter,49.0,2026-01-22,Churned – win back,0,
+lukas.mayer67@donau.com,Lukas,Mayer,Donau Digital,AT,lead,,0.0,,Nurture lead,1,
+julia.mayer354@kaernten.com,Julia,Mayer,Kärnten Foods,AT,customer,Business,134.1,2028-10-15,Active customer,1,2.0
+hannah.fuchs394@zuerich.com,Hannah,Fuchs,Zürich Finance,CH,customer,,0.0,,Nurture lead,0,
+lena.wagner374@salzburg.com,Lena,Wagner,Salzburg Media,AT,customer,Business,149.0,2027-04-24,At risk (inactive),1,
+julia.hofer209@linz.com,Julia,Hofer,Linz Software,AT,lead,,0.0,,Nurture lead,1,
+mia.eder237@tirol.com,Mia,Eder,Tirol Retail,AT,customer,Business,149.0,2026-04-08,Churned – win back,1,
+elias.schmid62@berlin.com,Elias,Schmid,Berlin Apps,DE,marketingqualifiedlead,Starter,49.0,2026-04-22,Churned – win back,0,
+david.fischer147@tirol.com,David,Fischer,Tirol Retail,AT,customer,Enterprise,499.0,2026-02-01,Churned – win back,1,10.0
+lena.weber38@donau.com,Lena,Weber,Donau Digital,AT,opportunity,Starter,49.0,2027-01-31,Active customer,0,1.0
+david.mayer286@zuerich.com,David,Mayer,Zürich Finance,AT,lead,Starter,49.0,2027-04-26,Churned – win back,1,
+noah.mueller383@kaernten.com,Noah,Müller,Kärnten Foods,AT,customer,,0.0,,Nurture lead,1,
+julia.leitner157@berlin.com,Julia,Leitner,Berlin Apps,DE,subscriber,Business,149.0,2027-07-04,Active customer,1,11.0
+jonas.hofer184@berlin.com,Jonas,Hofer,Berlin Apps,DE,customer,,0.0,,Nurture lead,1,
+paul.eder61@zuerich.com,Paul,Eder,Zürich Finance,CH,opportunity,Starter,49.0,2027-01-07,At risk (inactive),1,
+noah.leitner111@muenchen.com,Noah,Leitner,München Data,DE,marketingqualifiedlead,Starter,49.0,2027-05-15,At risk (inactive),0,
+elias.moser23@zuerich.com,Elias,Moser,Zürich Finance,CH,subscriber,,0.0,,Nurture lead,1,20.0
+sarah.fischer148@muenchen.com,Sarah,Fischer,München Data,DE,subscriber,Business,149.0,2027-03-24,Active customer,1,0.0
+anna.weber238@tirol.com,Anna,Weber,Tirol Retail,AT,customer,,0.0,,Nurture lead,1,
+jonas.eder247@hamburg.com,Jonas,Eder,Hamburg Shop,DE,customer,,0.0,,Nurture lead,0,
+sophie.huber288@wiener.com,Sophie,Huber,Wiener Logistik,AT,lead,,0.0,,Nurture lead,1,47.0
+lena.weber334@alpina.com,Lena,Weber,Alpina GmbH,AT,customer,Enterprise,499.0,2027-07-31,Churned – win back,0,
+felix.steiner133@linz.com,Felix,Steiner,Linz Software,AT,customer,Business,149.0,2028-05-22,Churned – win back,1,
+mia.leitner264@kaernten.com,Mia,Leitner,Kärnten Foods,AT,subscriber,,0.0,,Nurture lead,0,
+lena.moser191@donau.com,Lena,Moser,Donau Digital,AT,customer,,0.0,,Nurture lead,0,13.0
+lukas.mayer282@salzburg.com,Lukas,Mayer,Salzburg Media,AT,customer,Starter,49.0,2026-07-28,Churned – win back,1,
+jonas.leitner19@donau.com,Jonas,Leitner,Donau Digital,AT,lead,,0.0,,Nurture lead,1,
+marie.berger254@donau.com,Marie,Berger,Donau Digital,AT,customer,Starter,49.0,2027-04-01,At risk (inactive),1,
+anna.mayer315@hamburg.com,Anna,Mayer,Hamburg Shop,,customer,,0.0,,Nurture lead,0,29.0
+jonas.pichler174@zuerich.com,Jonas,Pichler,Zürich Finance,CH,customer,,0.0,,Nurture lead,0,1.0
+max.moser172@hamburg.com,Max,Moser,Hamburg Shop,AT,lead,Starter,49.0,2025-12-26,Churned – win back,1,
+emma.moser152@tirol.com,Emma,Moser,Tirol Retail,AT,marketingqualifiedlead,Enterprise,499.0,2027-05-26,VIP,1,
+julia.weber173@linz.com,Julia,Weber,Linz Software,AT,marketingqualifiedlead,,0.0,,Hot lead,1,
+hannah.huber312@graz.com,Hannah,Huber,Graz Tech,AT,lead,,0.0,,Nurture lead,1,
+noah.gruber83@donau.com,Noah,Gruber,Donau Digital,AT,opportunity,Business,149.0,2027-07-18,Active customer,0,11.0
+leon.mueller216@muenchen.com,Leon,Müller,München Data,DE,opportunity,Starter,44.1,2027-07-13,Active customer,1,16.0
+emma.fischer59@graz.com,Emma,Fischer,Graz Tech,AT,customer,Starter,49.0,2026-01-19,Churned – win back,1,47.0
+elias.hofer377@wiener.com,Elias,Hofer,Wiener Logistik,AT,opportunity,Enterprise,499.0,2027-07-24,VIP,0,
+jonas.gruber66@donau.com,Jonas,Gruber,Donau Digital,AT,lead,,0.0,,Nurture lead,1,
+julia.weber196@alpina.com,Julia,Weber,Alpina GmbH,AT,subscriber,Business,149.0,2028-01-29,At risk (inactive),0,
+leon.mayer138@graz.com,Leon,Mayer,Graz Tech,AT,lead,Enterprise,499.0,2026-04-30,Churned – win back,1,
+tobias.weber281@salzburg.com,Tobias,Weber,Salzburg Media,AT,customer,,0.0,,Nurture lead,0,
+sarah.mueller12@donau.com,Sarah,Müller,Donau Digital,AT,lead,,0.0,,Nurture lead,0,
+david.leitner155@berlin.com,David,Leitner,Berlin Apps,DE,lead,,0.0,,Nurture lead,1,
+hannah.berger208@tirol.com,Hannah,Berger,Tirol Retail,AT,customer,Starter,49.0,2026-08-24,Churned – win back,1,
+tobias.wagner171@kaernten.com,Tobias,Wagner,Kärnten Foods,AT,lead,Starter,49.0,2027-09-26,Active customer,1,1.0
+hannah.mayer400@tirol.com,Hannah,Mayer,Tirol Retail,AT,lead,,0.0,,Nurture lead,1,
+paul.gruber348@alpina.com,Paul,Gruber,Alpina GmbH,AT,lead,Starter,49.0,2026-07-10,Churned – win back,0,
+sophie.eder41@linz.com,Sophie,Eder,Linz Software,AT,opportunity,Business,149.0,2028-01-17,Active customer,1,2.0
+felix.wagner166@salzburg.com,Felix,Wagner,Salzburg Media,AT,subscriber,Business,149.0,2027-09-12,Active customer,1,2.0
+leon.leitner368@graz.com,Leon,Leitner,Graz Tech,AT,opportunity,,0.0,,Hot lead,0,3.0
+laura.pichler108@tirol.com,Laura,Pichler,Tirol Retail,AT,marketingqualifiedlead,Starter,44.1,2027-03-08,Active customer,0,2.0
+marie.fischer8@graz.com,Marie,Fischer,Graz Tech,AT,opportunity,Business,149.0,2027-03-28,At risk (inactive),0,
+julia.gruber382@salzburg.com,Julia,Gruber,Salzburg Media,AT,customer,,0.0,,Nurture lead,0,
+julia.fuchs381@donau.com,Julia,Fuchs,Donau Digital,AT,lead,,0.0,,Nurture lead,1,
+mia.leitner257@donau.com,Mia,Leitner,Donau Digital,AT,customer,Business,149.0,2027-08-22,Active customer,1,1.0
+sarah.weber52@alpina.com,Sarah,Weber,Alpina GmbH,AT,opportunity,,0.0,,Hot lead,1,
+laura.berger340@muenchen.com,Laura,Berger,München Data,DE,lead,,0.0,,Nurture lead,0,
+david.moser276@zuerich.com,David,Moser,Zürich Finance,CH,marketingqualifiedlead,Starter,49.0,2028-02-22,Active customer,0,4.0
+laura.hofer241@berlin.com,Laura,Hofer,Berlin Apps,DE,marketingqualifiedlead,,0.0,,Hot lead,1,
+anna.pichler260@salzburg.com,Anna,Pichler,Salzburg Media,AT,customer,Business,134.1,2027-08-27,Churned – win back,1,
+emma.berger180@kaernten.com,Emma,Berger,Kärnten Foods,,lead,Starter,49.0,2027-03-28,Active customer,0,8.0
+felix.fischer299@zuerich.com,Felix,Fischer,Zürich Finance,CH,customer,,0.0,,Nurture lead,1,
+leon.gruber200@linz.com,Leon,Gruber,Linz Software,AT,lead,,0.0,,Nurture lead,1,
+tobias.fuchs369@graz.com,Tobias,Fuchs,Graz Tech,AT,lead,,0.0,,Nurture lead,0,
+sophie.steiner278@graz.com,Sophie,Steiner,Graz Tech,AT,opportunity,,0.0,,Hot lead,0,
+emma.gruber112@zuerich.com,Emma,Gruber,Zürich Finance,CH,lead,Business,149.0,2026-03-18,Churned – win back,0,
+anna.mueller175@linz.com,Anna,Müller,Linz Software,AT,lead,,0.0,,Nurture lead,1,47.0
+emma.mayer69@salzburg.com,Emma,Mayer,Salzburg Media,AT,lead,Starter,49.0,2027-12-06,At risk (inactive),1,
+mia.berger101@salzburg.com,Mia,Berger,Salzburg Media,AT,marketingqualifiedlead,,0.0,,Hot lead,0,
+mia.leitner160@linz.com,Mia,Leitner,Linz Software,AT,opportunity,Business,149.0,2028-04-15,Active customer,1,1.0
+sarah.eder329@kaernten.com,Sarah,Eder,Kärnten Foods,,lead,Business,149.0,2028-06-26,At risk (inactive),0,41.0
+sarah.berger188@berlin.com,Sarah,Berger,Berlin Apps,DE,lead,,0.0,,Nurture lead,1,17.0
+marie.berger102@graz.com,Marie,Berger,Graz Tech,AT,customer,,0.0,,Nurture lead,1,
+jonas.mayer140@alpina.com,Jonas,Mayer,Alpina GmbH,AT,opportunity,,0.0,,Hot lead,1,7.0
+sarah.eder201@hamburg.com,Sarah,Eder,Hamburg Shop,DE,customer,,0.0,,Nurture lead,1,
+hannah.mueller82@alpina.com,Hannah,Müller,Alpina GmbH,AT,lead,,0.0,,Nurture lead,1,
+leon.mueller267@donau.com,Leon,Müller,Donau Digital,AT,marketingqualifiedlead,Enterprise,499.0,2027-12-24,VIP,1,35.0
+laura.fuchs218@wiener.com,Laura,Fuchs,Wiener Logistik,AT,lead,,0.0,,Nurture lead,1,
+leon.steiner58@salzburg.com,Leon,Steiner,Salzburg Media,AT,customer,,0.0,,Nurture lead,0,
+elias.steiner50@berlin.com,Elias,Steiner,Berlin Apps,DE,customer,Business,149.0,2027-03-23,At risk (inactive),1,
+sophie.pichler189@wiener.com,Sophie,Pichler,Wiener Logistik,AT,lead,,0.0,,Nurture lead,0,
+emma.mueller149@linz.com,Emma,Müller,Linz Software,AT,lead,,0.0,,Nurture lead,1,
+max.weber89@wiener.com,Max,Weber,Wiener Logistik,AT,opportunity,Business,149.0,2028-08-19,Active customer,0,10.0
+felix.fischer10@tirol.com,Felix,Fischer,Tirol Retail,AT,customer,Starter,49.0,2027-05-14,At risk (inactive),0,
+lukas.moser310@berlin.com,Lukas,Moser,Berlin Apps,DE,subscriber,Enterprise,499.0,2027-06-06,VIP,0,0.0
+marie.hofer277@zuerich.com,Marie,Hofer,Zürich Finance,CH,lead,,0.0,,Nurture lead,1,
+jonas.pichler393@linz.com,Jonas,Pichler,Linz Software,,customer,Starter,44.1,2028-05-07,At risk (inactive),0,
+elias.hofer14@alpina.com,Elias,Hofer,Alpina GmbH,AT,customer,,0.0,,Nurture lead,1,17.0
+marie.gruber214@muenchen.com,Marie,Gruber,München Data,DE,customer,Starter,49.0,2026-05-21,Churned – win back,0,
+laura.pichler313@salzburg.com,Laura,Pichler,Salzburg Media,AT,lead,Enterprise,499.0,2026-11-07,Churned – win back,1,
+hannah.fischer124@berlin.com,Hannah,Fischer,Berlin Apps,DE,customer,,0.0,,Nurture lead,1,14.0
+noah.moser107@berlin.com,Noah,Moser,Berlin Apps,DE,opportunity,,0.0,,Hot lead,1,
+marie.leitner258@graz.com,Marie,Leitner,Graz Tech,AT,subscriber,Starter,49.0,2027-07-18,At risk (inactive),1,
+emma.gruber308@zuerich.com,Emma,Gruber,Zürich Finance,CH,customer,Business,149.0,2027-10-21,Active customer,1,5.0
+tobias.mueller106@donau.com,Tobias,Müller,Donau Digital,AT,marketingqualifiedlead,Enterprise,449.1,2027-07-20,Churned – win back,0,
+paul.eder291@salzburg.com,Paul,Eder,Salzburg Media,AT,customer,,0.0,,Nurture lead,0,
+leon.mueller392@donau.com,Leon,Müller,Donau Digital,AT,lead,,0.0,,Nurture lead,1,18.0
+max.steiner80@salzburg.com,Max,Steiner,Salzburg Media,AT,customer,,0.0,,Nurture lead,0,50.0
+sophie.gruber105@kaernten.com,Sophie,Gruber,Kärnten Foods,AT,opportunity,Business,149.0,2026-11-24,Active customer,1,0.0
+julia.berger77@donau.com,Julia,Berger,Donau Digital,AT,customer,,0.0,,Nurture lead,1,
+elias.steiner22@tirol.com,Elias,Steiner,Tirol Retail,AT,marketingqualifiedlead,Starter,49.0,2026-06-04,Churned – win back,0,
+lena.mayer351@berlin.com,Lena,Mayer,Berlin Apps,DE,customer,,0.0,,Nurture lead,1,
+elias.eder143@zuerich.com,Elias,Eder,Zürich Finance,AT,customer,Enterprise,499.0,2027-12-13,VIP,1,5.0
+leon.wagner56@berlin.com,Leon,Wagner,Berlin Apps,DE,lead,,0.0,,Nurture lead,1,
+jonas.hofer136@wiener.com,Jonas,Hofer,Wiener Logistik,AT,marketingqualifiedlead,,0.0,,Hot lead,0,
+marie.eder362@kaernten.com,Marie,Eder,Kärnten Foods,AT,customer,,0.0,,Nurture lead,1,
+jonas.moser78@graz.com,Jonas,Moser,Graz Tech,AT,marketingqualifiedlead,,0.0,,Hot lead,1,
+elias.steiner259@salzburg.com,Elias,Steiner,Salzburg Media,AT,lead,,0.0,,Nurture lead,0,
+sarah.fischer135@zuerich.com,Sarah,Fischer,Zürich Finance,CH,customer,,0.0,,Nurture lead,0,
+max.steiner46@kaernten.com,Max,Steiner,Kärnten Foods,AT,subscriber,,0.0,,Nurture lead,0,7.0
+anna.moser242@donau.com,Anna,Moser,Donau Digital,AT,customer,Business,149.0,2027-08-20,Active customer,0,1.0
+leon.weber85@graz.com,Leon,Weber,Graz Tech,AT,opportunity,Starter,49.0,2027-05-03,Active customer,1,8.0
+hannah.mueller63@graz.com,Hannah,Müller,Graz Tech,AT,subscriber,Starter,49.0,2028-10-05,Active customer,1,0.0
+hannah.steiner182@hamburg.com,Hannah,Steiner,Hamburg Shop,DE,lead,,0.0,,Nurture lead,1,
+laura.mayer253@donau.com,Laura,Mayer,Donau Digital,AT,subscriber,Business,149.0,2027-09-13,Active customer,1,13.0
+anna.fischer280@kaernten.com,Anna,Fischer,Kärnten Foods,AT,customer,,0.0,,Nurture lead,1,1.0
+max.fuchs74@linz.com,Max,Fuchs,Linz Software,AT,marketingqualifiedlead,Business,149.0,2027-02-09,At risk (inactive),1,
+hannah.pichler33@salzburg.com,Hannah,Pichler,Salzburg Media,AT,customer,Starter,49.0,2027-08-16,Active customer,0,1.0
+mia.wagner55@donau.com,Mia,Wagner,Donau Digital,AT,customer,Starter,49.0,2028-10-13,Active customer,1,5.0
+laura.schmid88@salzburg.com,Laura,Schmid,Salzburg Media,AT,lead,Business,149.0,2027-08-10,Active customer,0,22.0
+laura.fischer324@tirol.com,Laura,Fischer,Tirol Retail,AT,lead,Business,149.0,2027-08-09,At risk (inactive),1,
+hannah.pichler179@kaernten.com,Hannah,Pichler,Kärnten Foods,,customer,Business,149.0,2027-08-18,At risk (inactive),1,
+lena.weber71@graz.com,Lena,Weber,Graz Tech,AT,customer,Starter,49.0,2027-01-12,Active customer,1,0.0
+mia.weber93@berlin.com,Mia,Weber,Berlin Apps,,customer,Starter,49.0,2027-04-07,Active customer,0,7.0
+lena.huber128@salzburg.com,Lena,Huber,Salzburg Media,AT,lead,,0.0,,Nurture lead,1,
+leon.wagner300@kaernten.com,Leon,Wagner,Kärnten Foods,AT,lead,,0.0,,Nurture lead,1,
+mia.berger163@kaernten.com,Mia,Berger,Kärnten Foods,AT,lead,Starter,44.1,2028-02-11,Active customer,1,3.0
+max.pichler132@graz.com,Max,Pichler,Graz Tech,AT,customer,,0.0,,Nurture lead,1,84.0
+marie.leitner90@graz.com,Marie,Leitner,Graz Tech,AT,customer,,0.0,,Nurture lead,1,
+anna.mueller125@donau.com,Anna,Müller,Donau Digital,AT,lead,,0.0,,Nurture lead,1,
+felix.schmid202@wiener.com,Felix,Schmid,Wiener Logistik,AT,subscriber,Starter,49.0,2027-12-18,Active customer,0,8.0
+sarah.moser118@zuerich.com,Sarah,Moser,Zürich Finance,CH,marketingqualifiedlead,Enterprise,499.0,2027-03-03,VIP,0,3.0
+anna.fischer317@donau.com,Anna,Fischer,Donau Digital,AT,lead,Starter,49.0,2026-02-21,Churned – win back,1,
+david.hofer44@zuerich.com,David,Hofer,Zürich Finance,CH,customer,Business,149.0,2027-07-28,At risk (inactive),1,
+julia.fuchs37@graz.com,Julia,Fuchs,Graz Tech,AT,marketingqualifiedlead,,0.0,,Hot lead,1,
+mia.fuchs249@kaernten.com,Mia,Fuchs,Kärnten Foods,AT,customer,,0.0,,Nurture lead,1,68.0
+anna.steiner134@hamburg.com,Anna,Steiner,Hamburg Shop,DE,lead,Starter,49.0,2026-04-19,Churned – win back,1,12.0
+david.schmid347@wiener.com,David,Schmid,Wiener Logistik,AT,lead,Starter,49.0,2027-06-26,Churned – win back,0,
+lena.moser158@linz.com,Lena,Moser,Linz Software,AT,customer,,0.0,,Nurture lead,1,
+hannah.hofer9@alpina.com,Hannah,Hofer,Alpina GmbH,AT,marketingqualifiedlead,Starter,49.0,2028-10-16,Active customer,1,2.0
+sarah.berger154@zuerich.com,Sarah,Berger,Zürich Finance,CH,customer,,0.0,,Nurture lead,0,77.0
+paul.mayer187@salzburg.com,Paul,Mayer,Salzburg Media,AT,marketingqualifiedlead,,0.0,,Hot lead,0,
+paul.steiner110@kaernten.com,Paul,Steiner,Kärnten Foods,AT,marketingqualifiedlead,,0.0,,Hot lead,1,
+david.hofer145@wiener.com,David,Hofer,Wiener Logistik,AT,marketingqualifiedlead,,0.0,,Hot lead,1,
+sophie.wagner96@zuerich.com,Sophie,Wagner,Zürich Finance,CH,marketingqualifiedlead,,0.0,,Hot lead,1,
+elias.hofer384@muenchen.com,Elias,Hofer,München Data,DE,marketingqualifiedlead,Starter,49.0,2028-06-07,Active customer,0,25.0
+lena.mayer215@wiener.com,Lena,Mayer,Wiener Logistik,AT,subscriber,,0.0,,Nurture lead,1,
+laura.wagner30@graz.com,Laura,Wagner,Graz Tech,AT,lead,Business,149.0,2027-10-13,At risk (inactive),1,
+emma.wagner95@wiener.com,Emma,Wagner,Wiener Logistik,AT,customer,,0.0,,Nurture lead,1,11.0
+jonas.wagner212@zuerich.com,Jonas,Wagner,Zürich Finance,CH,lead,Business,149.0,2027-12-10,Active customer,1,2.0
+laura.eder103@wiener.com,Laura,Eder,Wiener Logistik,AT,opportunity,,0.0,,Hot lead,1,
+hannah.mayer81@donau.com,Hannah,Mayer,Donau Digital,AT,customer,Starter,49.0,2026-03-20,Churned – win back,1,
+jonas.wagner388@zuerich.com,Jonas,Wagner,Zürich Finance,CH,customer,,0.0,,Nurture lead,1,
+mia.pichler355@graz.com,Mia,Pichler,Graz Tech,AT,lead,Starter,39.2,2028-07-12,Active customer,1,2.0
+anna.leitner221@muenchen.com,Anna,Leitner,München Data,DE,opportunity,,0.0,,Hot lead,0,
+felix.huber206@salzburg.com,Felix,Huber,Salzburg Media,AT,customer,Business,149.0,2027-06-18,Active customer,0,1.0
+elias.huber129@tirol.com,Elias,Huber,Tirol Retail,AT,lead,,0.0,,Nurture lead,1,
+hannah.hofer252@salzburg.com,Hannah,Hofer,Salzburg Media,AT,opportunity,,0.0,,Hot lead,0,
+laura.wagner24@muenchen.com,Laura,Wagner,München Data,DE,marketingqualifiedlead,,0.0,,Hot lead,0,5.0
+max.hofer121@alpina.com,Max,Hofer,Alpina GmbH,AT,customer,,0.0,,Nurture lead,0,
+julia.weber268@donau.com,Julia,Weber,Donau Digital,AT,customer,,0.0,,Nurture lead,1,
+david.weber397@muenchen.com,David,Weber,München Data,DE,lead,,0.0,,Nurture lead,0,
+julia.huber305@kaernten.com,Julia,Huber,Kärnten Foods,AT,marketingqualifiedlead,,0.0,,Hot lead,1,
+noah.mayer244@hamburg.com,Noah,Mayer,Hamburg Shop,DE,lead,,0.0,,Nurture lead,0,
+hannah.schmid164@zuerich.com,Hannah,Schmid,Zürich Finance,CH,customer,,0.0,,Nurture lead,1,
+laura.gruber43@zuerich.com,Laura,Gruber,Zürich Finance,AT,customer,Starter,49.0,2027-07-08,Churned – win back,1,
+felix.weber239@graz.com,Felix,Weber,Graz Tech,AT,opportunity,Business,134.1,2026-04-12,Churned – win back,1,
+paul.moser117@hamburg.com,Paul,Moser,Hamburg Shop,DE,lead,Business,134.1,2027-03-10,Churned – win back,1,
+noah.steiner255@graz.com,Noah,Steiner,Graz Tech,AT,subscriber,,0.0,,Nurture lead,1,10.0
+julia.steiner159@muenchen.com,Julia,Steiner,München Data,DE,customer,Starter,49.0,2028-09-24,Churned – win back,1,
+lena.mueller371@zuerich.com,Lena,Müller,Zürich Finance,CH,lead,,0.0,,Nurture lead,0,
+anna.mayer65@muenchen.com,Anna,Mayer,München Data,DE,customer,Business,149.0,2027-04-19,Active customer,1,2.0
+anna.berger122@wiener.com,Anna,Berger,Wiener Logistik,AT,lead,Starter,49.0,2026-09-13,Churned – win back,1,4.0
+elias.fischer301@tirol.com,Elias,Fischer,Tirol Retail,AT,subscriber,,0.0,,Nurture lead,1,
+leon.schmid265@tirol.com,Leon,Schmid,Tirol Retail,AT,lead,Business,134.1,2026-02-01,Churned – win back,1,
+felix.huber266@salzburg.com,Felix,Huber,Salzburg Media,AT,subscriber,,0.0,,Nurture lead,0,
+mia.moser150@salzburg.com,Mia,Moser,Salzburg Media,AT,customer,,0.0,,Nurture lead,0,1.0
+mia.gruber204@donau.com,Mia,Gruber,Donau Digital,AT,customer,,0.0,,Nurture lead,1,9.0
+sophie.fischer346@donau.com,Sophie,Fischer,Donau Digital,AT,customer,,0.0,,Nurture lead,0,
+jonas.steiner84@linz.com,Jonas,Steiner,Linz Software,AT,lead,Business,149.0,2028-10-01,Active customer,1,26.0
+marie.weber256@salzburg.com,Marie,Weber,Salzburg Media,AT,lead,Starter,49.0,2025-12-27,Churned – win back,1,
+jonas.hofer199@linz.com,Jonas,Hofer,Linz Software,AT,marketingqualifiedlead,Business,149.0,2027-08-23,Churned – win back,1,17.0
+emma.weber292@kaernten.com,Emma,Weber,Kärnten Foods,AT,customer,,0.0,,Nurture lead,1,
+leon.eder32@zuerich.com,Leon,Eder,Zürich Finance,CH,lead,,0.0,,Nurture lead,1,
+noah.wagner4@muenchen.com,Noah,Wagner,München Data,DE,customer,Starter,49.0,2026-02-15,Churned – win back,0,
+marie.wagner18@alpina.com,Marie,Wagner,Alpina GmbH,AT,lead,Starter,49.0,2027-03-13,Active customer,1,0.0
+elias.fuchs350@linz.com,Elias,Fuchs,Linz Software,AT,customer,Business,149.0,2026-02-02,Churned – win back,1,
+sarah.hofer294@alpina.com,Sarah,Hofer,Alpina GmbH,AT,lead,Starter,49.0,2027-07-22,At risk (inactive),1,
+felix.wagner353@muenchen.com,Felix,Wagner,München Data,DE,customer,Business,149.0,2027-02-11,Active customer,1,13.0
+elias.hofer240@tirol.com,Elias,Hofer,Tirol Retail,AT,opportunity,Starter,39.2,2026-07-23,Churned – win back,0,29.0
+jonas.eder97@donau.com,Jonas,Eder,Donau Digital,AT,lead,,0.0,,Nurture lead,0,
+max.fischer192@tirol.com,Max,Fischer,Tirol Retail,AT,opportunity,,0.0,,Hot lead,1,38.0
+lukas.huber91@hamburg.com,Lukas,Huber,Hamburg Shop,DE,customer,,0.0,,Nurture lead,0,
+lena.fischer396@zuerich.com,Lena,Fischer,Zürich Finance,,customer,,0.0,,Nurture lead,0,29.0
+leon.schmid183@salzburg.com,Leon,Schmid,Salzburg Media,AT,marketingqualifiedlead,Business,134.1,2026-01-25,Churned – win back,0,0.0
+julia.berger207@graz.com,Julia,Berger,Graz Tech,AT,marketingqualifiedlead,,0.0,,Hot lead,1,
+lena.huber126@tirol.com,Lena,Huber,Tirol Retail,AT,marketingqualifiedlead,Starter,49.0,2028-01-22,At risk (inactive),0,37.0
+noah.schmid309@linz.com,Noah,Schmid,Linz Software,AT,customer,,0.0,,Nurture lead,1,
+noah.pichler116@salzburg.com,Noah,Pichler,Salzburg Media,AT,marketingqualifiedlead,,0.0,,Hot lead,0,
+lena.mayer34@hamburg.com,Lena,Mayer,Hamburg Shop,DE,customer,Starter,49.0,2027-02-07,Active customer,0,26.0
+mia.huber275@muenchen.com,Mia,Huber,München Data,AT,marketingqualifiedlead,,0.0,,Hot lead,1,
+hannah.wagner186@hamburg.com,Hannah,Wagner,Hamburg Shop,DE,lead,Enterprise,499.0,2027-09-01,VIP,1,
+marie.weber165@hamburg.com,Marie,Weber,Hamburg Shop,DE,lead,,0.0,,Nurture lead,1,
+paul.fischer274@salzburg.com,Paul,Fischer,Salzburg Media,AT,customer,,0.0,,Nurture lead,1,16.0
+sophie.huber293@linz.com,Sophie,Huber,Linz Software,AT,customer,Starter,49.0,2028-04-19,At risk (inactive),1,47.0
+sophie.mayer295@zuerich.com,Sophie,Mayer,Zürich Finance,CH,customer,Enterprise,499.0,2027-03-13,VIP,1,4.0
+sarah.huber349@salzburg.com,Sarah,Huber,Salzburg Media,AT,customer,Starter,49.0,2027-07-02,Active customer,0,10.0
+noah.fuchs250@linz.com,Noah,Fuchs,Linz Software,AT,marketingqualifiedlead,,0.0,,Hot lead,0,
+emma.schmid177@alpina.com,Emma,Schmid,Alpina GmbH,AT,opportunity,Business,149.0,2027-09-07,Active customer,0,2.0
+leon.schmid298@salzburg.com,Leon,Schmid,Salzburg Media,AT,customer,,0.0,,Nurture lead,0,
+anna.hofer47@berlin.com,Anna,Hofer,Berlin Apps,DE,subscriber,,0.0,,Nurture lead,0,
+mia.hofer146@alpina.com,Mia,Hofer,Alpina GmbH,AT,lead,Business,149.0,2027-01-08,At risk (inactive),1,
+anna.wagner246@salzburg.com,Anna,Wagner,Salzburg Media,AT,lead,Starter,49.0,2027-01-29,Active customer,1,17.0
+david.pichler114@salzburg.com,David,Pichler,Salzburg Media,AT,marketingqualifiedlead,,0.0,,Hot lead,1,
+mia.fischer36@muenchen.com,Mia,Fischer,München Data,DE,marketingqualifiedlead,Starter,49.0,2026-10-27,Churned – win back,1,
+mia.huber269@wiener.com,Mia,Huber,Wiener Logistik,AT,subscriber,Business,149.0,2026-03-08,Churned – win back,1,23.0
+hannah.leitner389@zuerich.com,Hannah,Leitner,Zürich Finance,CH,subscriber,Starter,49.0,2028-09-08,Active customer,0,1.0
+jonas.hofer284@zuerich.com,Jonas,Hofer,Zürich Finance,CH,opportunity,Starter,49.0,2027-06-21,At risk (inactive),1,31.0
+tobias.huber99@muenchen.com,Tobias,Huber,München Data,DE,subscriber,Starter,49.0,2028-04-19,At risk (inactive),0,52.0
+anna.huber211@tirol.com,Anna,Huber,Tirol Retail,AT,opportunity,,0.0,,Hot lead,1,
+jonas.wagner235@salzburg.com,Jonas,Wagner,Salzburg Media,AT,marketingqualifiedlead,,0.0,,Hot lead,0,18.0
+emma.berger167@donau.com,Emma,Berger,Donau Digital,AT,customer,Starter,49.0,2028-09-10,At risk (inactive),1,61.0
+julia.wagner341@tirol.com,Julia,Wagner,Tirol Retail,AT,customer,Business,149.0,2027-01-03,At risk (inactive),0,34.0
+lukas.gruber213@graz.com,Lukas,Gruber,Graz Tech,AT,lead,Business,149.0,2026-12-16,Active customer,1,11.0
+max.huber5@alpina.com,Max,Huber,Alpina GmbH,AT,opportunity,Starter,49.0,2027-09-07,At risk (inactive),0,
+sophie.mayer344@zuerich.com,Sophie,Mayer,Zürich Finance,AT,customer,,0.0,,Nurture lead,1,
+sarah.huber28@graz.com,Sarah,Huber,Graz Tech,AT,marketingqualifiedlead,Business,149.0,2027-10-09,Active customer,1,2.0
+max.weber229@donau.com,Max,Weber,Donau Digital,AT,customer,Starter,49.0,2027-03-06,At risk (inactive),0,
+laura.mayer2@graz.com,Laura,Mayer,Graz Tech,AT,customer,Enterprise,499.0,2027-08-24,VIP,0,86.0
+jonas.mueller271@berlin.com,Jonas,Müller,Berlin Apps,DE,subscriber,,0.0,,Nurture lead,1,
+sarah.mueller379@kaernten.com,Sarah,Müller,Kärnten Foods,AT,customer,Business,149.0,2028-06-07,Active customer,1,2.0
+noah.berger144@alpina.com,Noah,Berger,Alpina GmbH,AT,lead,Starter,49.0,2027-05-26,At risk (inactive),1,
+laura.wagner210@kaernten.com,Laura,Wagner,Kärnten Foods,AT,lead,Enterprise,449.1,2026-10-24,Churned – win back,0,
+felix.mayer25@wiener.com,Felix,Mayer,Wiener Logistik,AT,lead,Starter,49.0,2027-05-16,At risk (inactive),1,
+julia.hofer366@alpina.com,Julia,Hofer,Alpina GmbH,AT,customer,,0.0,,Nurture lead,1,51.0
+paul.pichler262@zuerich.com,Paul,Pichler,Zürich Finance,CH,lead,,0.0,,Nurture lead,1,
+david.gruber1@hamburg.com,David,Gruber,Hamburg Shop,,customer,Starter,49.0,2026-10-07,Churned – win back,0,
+sarah.huber92@alpina.com,Sarah,Huber,Alpina GmbH,AT,opportunity,Starter,49.0,2028-08-09,Churned – win back,0,8.0
+hannah.fuchs139@salzburg.com,Hannah,Fuchs,Salzburg Media,AT,customer,Business,149.0,2027-10-13,Active customer,1,2.0
+leon.leitner304@zuerich.com,Leon,Leitner,Zürich Finance,CH,customer,Starter,49.0,2028-08-06,At risk (inactive),1,
+mia.moser285@linz.com,Mia,Moser,Linz Software,AT,subscriber,,0.0,,Nurture lead,1,
+mia.berger31@graz.com,Mia,Berger,Graz Tech,,marketingqualifiedlead,Starter,49.0,2027-01-18,Active customer,1,15.0
+sarah.mueller302@wiener.com,Sarah,Müller,Wiener Logistik,AT,lead,Starter,49.0,2028-08-04,Active customer,1,12.0
+sophie.berger306@salzburg.com,Sophie,Berger,Salzburg Media,AT,customer,Starter,49.0,2026-06-05,Churned – win back,1,
+jonas.huber54@graz.com,Jonas,Huber,Graz Tech,AT,customer,Starter,49.0,2028-10-12,Active customer,1,8.0
+sarah.fischer303@hamburg.com,Sarah,Fischer,Hamburg Shop,DE,marketingqualifiedlead,,0.0,,Hot lead,1,
+david.mueller73@zuerich.com,David,Müller,Zürich Finance,CH,lead,,0.0,,Nurture lead,1,
+lukas.leitner372@kaernten.com,Lukas,Leitner,Kärnten Foods,AT,marketingqualifiedlead,Enterprise,449.1,2027-05-24,VIP,1,
+leon.fischer72@graz.com,Leon,Fischer,Graz Tech,AT,marketingqualifiedlead,,0.0,,Hot lead,1,
+max.schmid75@hamburg.com,Max,Schmid,Hamburg Shop,DE,customer,,0.0,,Nurture lead,0,
+julia.gruber195@muenchen.com,Julia,Gruber,München Data,DE,marketingqualifiedlead,Business,149.0,2026-01-15,Churned – win back,1,
+julia.gruber87@linz.com,Julia,Gruber,Linz Software,AT,lead,Starter,49.0,2027-03-16,Active customer,0,1.0
+max.hofer234@tirol.com,Max,Hofer,Tirol Retail,AT,lead,Starter,49.0,2026-06-22,Churned – win back,1,
+laura.wagner142@salzburg.com,Laura,Wagner,Salzburg Media,AT,customer,Enterprise,499.0,2026-04-25,Churned – win back,1,
+hannah.mueller15@linz.com,Hannah,Müller,Linz Software,AT,subscriber,,0.0,,Nurture lead,0,
+paul.hofer320@linz.com,Paul,Hofer,Linz Software,AT,lead,,0.0,,Nurture lead,0,
+julia.huber86@wiener.com,Julia,Huber,Wiener Logistik,AT,lead,Starter,49.0,2027-08-14,At risk (inactive),0,
+laura.pichler11@graz.com,Laura,Pichler,Graz Tech,AT,lead,,0.0,,Nurture lead,0,
+sophie.leitner16@zuerich.com,Sophie,Leitner,Zürich Finance,CH,opportunity,Starter,39.2,2026-02-28,Churned – win back,1,
+jonas.leitner168@graz.com,Jonas,Leitner,Graz Tech,AT,customer,Starter,49.0,2028-01-02,At risk (inactive),1,
+jonas.leitner248@zuerich.com,Jonas,Leitner,Zürich Finance,CH,lead,Enterprise,499.0,2027-08-02,VIP,1,
+hannah.pichler322@linz.com,Hannah,Pichler,Linz Software,AT,customer,,0.0,,Nurture lead,1,
+emma.hofer325@alpina.com,Emma,Hofer,Alpina GmbH,AT,lead,,0.0,,Nurture lead,1,
+felix.leitner316@berlin.com,Felix,Leitner,Berlin Apps,DE,customer,Starter,49.0,2028-07-03,Active customer,1,18.0
+max.steiner352@wiener.com,Max,Steiner,Wiener Logistik,AT,customer,,0.0,,Nurture lead,0,
+noah.moser60@hamburg.com,Noah,Moser,Hamburg Shop,DE,lead,,0.0,,Nurture lead,1,
+sophie.pichler380@graz.com,Sophie,Pichler,Graz Tech,AT,customer,Enterprise,499.0,2028-02-26,VIP,0,6.0
+paul.schmid104@tirol.com,Paul,Schmid,Tirol Retail,AT,marketingqualifiedlead,,0.0,,Hot lead,1,
+hannah.eder26@salzburg.com,Hannah,Eder,Salzburg Media,AT,lead,Enterprise,499.0,2028-09-17,VIP,0,2.0
+jonas.wagner64@tirol.com,Jonas,Wagner,Tirol Retail,AT,customer,Business,149.0,2028-09-18,Active customer,1,0.0
+leon.mueller263@alpina.com,Leon,Müller,Alpina GmbH,AT,customer,,0.0,,Nurture lead,1,
+felix.mueller48@zuerich.com,Felix,Müller,Zürich Finance,CH,lead,Starter,49.0,2027-04-16,At risk (inactive),1,
+max.hofer398@alpina.com,Max,Hofer,Alpina GmbH,AT,lead,,0.0,,Nurture lead,0,
+noah.leitner113@zuerich.com,Noah,Leitner,Zürich Finance,CH,opportunity,,0.0,,Hot lead,1,4.0
+felix.wagner279@wiener.com,Felix,Wagner,Wiener Logistik,AT,lead,,0.0,,Nurture lead,1,
+jonas.mueller20@linz.com,Jonas,Müller,Linz Software,AT,lead,Starter,49.0,2027-01-23,Active customer,0,1.0
+leon.weber321@graz.com,Leon,Weber,Graz Tech,AT,lead,Starter,49.0,2026-11-10,Churned – win back,1,
+max.pichler205@kaernten.com,Max,Pichler,Kärnten Foods,AT,customer,,0.0,,Nurture lead,0,26.0
+lukas.huber261@berlin.com,Lukas,Huber,Berlin Apps,AT,lead,Business,119.2,2028-05-28,At risk (inactive),1,
+lena.mueller3@zuerich.com,Lena,Müller,Zürich Finance,AT,subscriber,,0.0,,Nurture lead,0,
+laura.huber297@wiener.com,Laura,Huber,Wiener Logistik,AT,lead,,0.0,,Nurture lead,1,
+lukas.berger29@linz.com,Lukas,Berger,Linz Software,AT,marketingqualifiedlead,Starter,49.0,2028-01-19,Active customer,1,8.0
+marie.pichler169@alpina.com,Marie,Pichler,Alpina GmbH,AT,opportunity,,0.0,,Hot lead,1,
+jonas.steiner176@hamburg.com,Jonas,Steiner,Hamburg Shop,DE,customer,,0.0,,Nurture lead,1,9.0
+sophie.moser6@graz.com,Sophie,Moser,Graz Tech,AT,marketingqualifiedlead,,0.0,,Hot lead,0,
+paul.mayer345@hamburg.com,Paul,Mayer,Hamburg Shop,DE,customer,Starter,49.0,2026-11-22,At risk (inactive),0,

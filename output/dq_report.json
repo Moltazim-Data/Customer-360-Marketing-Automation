@@ -1,0 +1,20 @@
+{
+  "rows_in": {
+    "crm_contacts": 431,
+    "contracts": 199,
+    "product_usage": 1632
+  },
+  "crm_missing_email": 6,
+  "crm_duplicate_contacts": 25,
+  "usage_duplicate_events": 30,
+  "rows_out": {
+    "stg_contacts": 400,
+    "stg_contracts": 199,
+    "stg_usage": 1602
+  },
+  "customer_360_rows": 400,
+  "contracts_without_crm_contact": 0,
+  "trigger_renewal_60d": 9,
+  "trigger_reactivation_30d": 27,
+  "mrr_at_risk_eur": 3418.0
+}

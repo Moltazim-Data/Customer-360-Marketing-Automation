@@ -1,0 +1,40 @@
+{
+  "name": "Customer 360 – weekly refresh & HubSpot sync",
+  "nodes": [
+    {"parameters": {"rule": {"interval": [{"field": "weeks", "triggerAtDay": [1], "triggerAtHour": 7}]}},
+     "name": "Every Monday 07:00", "type": "n8n-nodes-base.scheduleTrigger", "typeVersion": 1.2, "position": [0, 0]},
+    {"parameters": {"command": "cd /data/customer-360 && python src/etl.py"},
+     "name": "Run ETL + model", "type": "n8n-nodes-base.executeCommand", "typeVersion": 1, "position": [220, 0]},
+    {"parameters": {"fileSelector": "/data/customer-360/output/hubspot_import_all.csv"},
+     "name": "Read HubSpot file", "type": "n8n-nodes-base.readWriteFile", "typeVersion": 1, "position": [440, 0]},
+    {"parameters": {"operation": "csv"},
+     "name": "Parse CSV", "type": "n8n-nodes-base.extractFromFile", "typeVersion": 1, "position": [660, 0]},
+    {"parameters": {"batchSize": 100, "options": {}},
+     "name": "Batches of 100", "type": "n8n-nodes-base.splitInBatches", "typeVersion": 3, "position": [880, 0]},
+    {"parameters": {"method": "POST", "url": "https://api.hubapi.com/crm/v3/objects/contacts/batch/upsert",
+       "authentication": "predefinedCredentialType", "nodeCredentialType": "hubspotAppToken",
+       "sendBody": true, "specifyBody": "json",
+       "jsonBody": "={{ { inputs: $input.all().map(i => ({ idProperty: 'email', id: i.json.email, properties: { c360_segment: i.json.c360_segment, c360_plan: i.json.c360_plan, c360_mrr: i.json.c360_mrr, c360_contract_end: i.json.c360_contract_end, c360_marketing_optin: i.json.c360_marketing_optin, c360_days_since_active: i.json.c360_days_since_active } })) } }}",
+       "options": {"response": {"response": {"neverError": false}}}},
+     "name": "HubSpot batch upsert", "type": "n8n-nodes-base.httpRequest", "typeVersion": 4.2, "position": [1100, 0]},
+    {"parameters": {"fileSelector": "/data/customer-360/output/dq_report.json"},
+     "name": "Read DQ report", "type": "n8n-nodes-base.readWriteFile", "typeVersion": 1, "position": [1100, 200]},
+    {"parameters": {"operation": "fromJson"},
+     "name": "Parse DQ report", "type": "n8n-nodes-base.extractFromFile", "typeVersion": 1, "position": [1320, 200]},
+    {"parameters": {"toEmail": "marketing-ops@example.com", "subject": "Customer 360 – weekly sync done",
+       "emailFormat": "text",
+       "text": "=Customers: {{ $json.data.customer_360_rows }}\nRenewal trigger (60d): {{ $json.data.trigger_renewal_60d }}\nRe-activation trigger: {{ $json.data.trigger_reactivation_30d }}\nMRR at risk: {{ $json.data.mrr_at_risk_eur }} €\nDuplicates removed: {{ $json.data.crm_duplicate_contacts }}"},
+     "name": "E-mail summary", "type": "n8n-nodes-base.emailSend", "typeVersion": 2.1, "position": [1540, 200]}
+  ],
+  "connections": {
+    "Every Monday 07:00": {"main": [[{"node": "Run ETL + model", "type": "main", "index": 0}]]},
+    "Run ETL + model": {"main": [[{"node": "Read HubSpot file", "type": "main", "index": 0}]]},
+    "Read HubSpot file": {"main": [[{"node": "Parse CSV", "type": "main", "index": 0}]]},
+    "Parse CSV": {"main": [[{"node": "Batches of 100", "type": "main", "index": 0}]]},
+    "Batches of 100": {"main": [[{"node": "Read DQ report", "type": "main", "index": 0}], [{"node": "HubSpot batch upsert", "type": "main", "index": 0}]]},
+    "HubSpot batch upsert": {"main": [[{"node": "Batches of 100", "type": "main", "index": 0}]]},
+    "Read DQ report": {"main": [[{"node": "Parse DQ report", "type": "main", "index": 0}]]},
+    "Parse DQ report": {"main": [[{"node": "E-mail summary", "type": "main", "index": 0}]]}
+  },
+  "settings": {"executionOrder": "v1"}
+}

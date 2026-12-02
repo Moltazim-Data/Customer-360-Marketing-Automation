@@ -1,0 +1,432 @@
+hs_object_id,email,firstname,lastname,company,country,lifecyclestage,phone,createdate,newsletter_optin
+1186,hannah.wagner186@hamburg.com,Hannah,Wagner,Hamburg Shop,DE,lead,+43 654 3805274,2026-05-21,yes
+1223,marie.wagner223@muenchen.com,Marie,Wagner,München Data,DE,customer,+43 665 7588425,2024-11-22,
+5048,FELIX.MUELLER48@ZUERICH.COM,Felix,Müller,Zürich Finance,CH,lead,,2026-09-30,true
+1199,jonas.hofer199@linz.com,Jonas,Hofer,Linz Software,AT,marketingqualifiedlead,+43 687 9396422,2026-03-29,true
+1327,mia.weber327@wiener.com,Mia,Weber,Wiener Logistik,AT,lead,,2025-01-17,TRUE
+1292, emma.weber292@kaernten.com ,Emma,Weber,Kärnten Foods,AT,customer,+43 671 2305378,2026-03-29,TRUE
+1137,david.eder137@alpina.com,David,Eder,Alpina GmbH,Österreich,subscriber,+43 654 2882551,2024-08-26,
+5059,EMMA.FISCHER59@GRAZ.COM,Emma,Fischer,Graz Tech,AT,lead,,2026-09-27,true
+1126,lena.huber126@tirol.com,Lena,Huber,Tirol Retail,AT,marketingqualifiedlead,+43 652 7660463,2026-05-15,false
+1180,emma.berger180@kaernten.com,Emma,Berger,Kärnten Foods,,lead,+43 661 7376562,2025-06-26,false
+1336,hannah.mueller336@berlin.com,Hannah,Müller,Berlin Apps,DE,customer,+43 680 3146546,2024-07-03,
+1138,leon.mayer138@graz.com,Leon,Mayer,Graz Tech,AT,lead,+43 657 4446065,2025-05-10,yes
+1080, max.steiner80@salzburg.com ,Max,Steiner,Salzburg Media,AT,customer,+43 695 8487220,2025-10-10,
+9005,,Julia,Fischer,Tirol Retail,AT,subscriber,,2026-11-20,
+1310,lukas.moser310@berlin.com,Lukas,Moser,Berlin Apps,DE,subscriber,,2025-09-03,false
+1266,felix.huber266@salzburg.com,Felix,Huber,Salzburg Media,AT,subscriber,+43 687 2828260,2026-03-16,false
+1029,LUKAS.BERGER29@LINZ.COM,Lukas,Berger,Linz Software,AT,marketingqualifiedlead,+43 677 7785090,2026-10-22,yes
+1128,lena.huber128@salzburg.com,Lena,Huber,Salzburg Media,AT,lead,+43 681 3251501,2025-12-02,yes
+1271,jonas.mueller271@berlin.com,Jonas,Müller,Berlin Apps,DE,subscriber,+43 658 4324120,2026-07-09,TRUE
+1379,sarah.mueller379@kaernten.com,Sarah,Müller,Kärnten Foods,AT,customer,+43 662 6669584,2026-07-10,yes
+1268, julia.weber268@donau.com ,Julia,Weber,Donau Digital,AT,customer,+43 669 1676621,2026-02-12,TRUE
+1156,paul.fischer156@tirol.com,Paul,Fischer,Tirol Retail,AT,marketingqualifiedlead,+43 653 5504038,2024-06-26,
+1008,marie.fischer8@graz.com,Marie,Fischer,Graz Tech,AT,opportunity,,2025-06-03,
+1259,elias.steiner259@salzburg.com,Elias,Steiner,Salzburg Media,AT,lead,+43 689 5069884,2025-10-29,
+9000,,Sarah,Huber,Donau Digital,AT,subscriber,,2026-11-20,
+1158,LENA.MOSER158@LINZ.COM,Lena,Moser,Linz Software,AT,customer,+43 697 2968239,2026-01-04,yes
+1110,PAUL.STEINER110@KAERNTEN.COM,Paul,Steiner,Kärnten Foods,AT,marketingqualifiedlead,+43 657 7988386,2026-01-08,true
+5179,hannah.pichler179@kaernten.com,Hannah,Pichler,Kärnten Foods,AT,lead,,2026-10-26,true
+1398,max.hofer398@alpina.com,Max,Hofer,Alpina GmbH,AT,lead,,2026-10-01,
+1032,leon.eder32@zuerich.com,Leon,Eder,Zürich Finance,CH,lead,+43 657 9902071,2026-03-29,TRUE
+1148,sarah.fischer148@muenchen.com,Sarah,Fischer,München Data,DE,subscriber,+43 653 5105957,2025-03-12,yes
+1312,hannah.huber312@graz.com,Hannah,Huber,Graz Tech,AT,lead,+43 650 9767135,2025-04-24,true
+1122,anna.berger122@wiener.com,Anna,Berger,Wiener Logistik,at,lead,+43 690 4906349,2026-03-10,TRUE
+1050,elias.steiner50@berlin.com,Elias,Steiner,Berlin Apps,DE,customer,+43 664 9959220,2025-08-13,yes
+1247,jonas.eder247@hamburg.com,Jonas,Eder,Hamburg Shop,DE,customer,+43 654 6203780,2025-03-20,false
+1046,max.steiner46@kaernten.com,Max,Steiner,Kärnten Foods,AT,subscriber,+43 671 9158272,2025-11-05,false
+1305,julia.huber305@kaernten.com,Julia,Huber,Kärnten Foods,AT,marketingqualifiedlead,+43 686 2034137,2026-02-14,true
+1337,hannah.gruber337@hamburg.com,Hannah,Gruber,Hamburg Shop,DE,customer,+43 691 2498202,2024-09-20,false
+5151,LUKAS.FISCHER151@ALPINA.COM,Lukas,Fischer,Alpina GmbH,AT,lead,,2026-09-23,true
+1197,elias.leitner197@linz.com,Elias,Leitner,Linz Software,AT,customer,+43 686 7704473,2025-01-06,TRUE
+1207,julia.berger207@graz.com,Julia,Berger,Graz Tech,AT,marketingqualifiedlead,,2026-05-03,yes
+1174,jonas.pichler174@zuerich.com,Jonas,Pichler,Zürich Finance,CH,customer,+43 652 4854842,2025-04-10,
+1386,jonas.weber386@alpina.com,Jonas,Weber,Alpina GmbH,AT,lead,+43 691 3983202,2024-12-07,TRUE
+1112,emma.gruber112@zuerich.com,Emma,Gruber,Zürich Finance,CH,lead,+43 674 3479264,2025-07-07,false
+1320,paul.hofer320@linz.com,Paul,Hofer,Linz Software,AT,lead,,2026-09-04,
+1141,MARIE.EDER141@TIROL.COM,Marie,Eder,Tirol Retail,AT,lead,+43 694 2069713,2024-10-08,true
+1288,sophie.huber288@wiener.com,Sophie,Huber,Wiener Logistik,AT,lead,,2025-03-20,yes
+1309,noah.schmid309@linz.com,Noah,Schmid,Linz Software,AT,customer,,2026-05-17,true
+1314,hannah.weber314@donau.com,Hannah,Weber,Donau Digital,AT,lead,+43 676 5431477,2024-08-28,yes
+1342,noah.eder342@tirol.com,Noah,Eder,Tirol Retail,,subscriber,+43 670 1973306,2024-09-04,false
+1381,julia.fuchs381@donau.com,Julia,Fuchs,Donau Digital,AT,lead,+43 653 8261353,2025-06-12,yes
+1302,sarah.mueller302@wiener.com,Sarah,Müller,Wiener Logistik,Österreich,lead,+43 662 2627170,2026-08-13,TRUE
+1232,felix.hofer232@muenchen.com,Felix,Hofer,München Data,DE,subscriber,,2024-11-20,
+5185,leon.mayer185@salzburg.com,Leon,Mayer,Salzburg Media,AT,lead,,2026-10-19,true
+1289,paul.leitner289@kaernten.com,Paul,Leitner,Kärnten Foods,AT,customer,+43 695 6986539,2024-08-22,
+1007, emma.gruber7@berlin.com ,Emma,Gruber,Berlin Apps,DE,marketingqualifiedlead,,2024-10-12,TRUE
+5333,LEON.EDER333@LINZ.COM,Leon,Eder,Linz Software,AT,lead,,2026-10-07,true
+1230,max.fuchs230@zuerich.com,Max,Fuchs,Zürich Finance,CH,lead,+43 655 7047102,2025-01-14,TRUE
+1021,laura.schmid21@zuerich.com,Laura,Schmid,Zürich Finance,CH,marketingqualifiedlead,+43 651 2539438,2025-01-06,false
+1334,lena.weber334@alpina.com,Lena,Weber,Alpina GmbH,AT,customer,,2025-03-23,false
+1096,sophie.wagner96@zuerich.com,Sophie,Wagner,Zürich Finance,CH,marketingqualifiedlead,,2026-01-10,yes
+1313,laura.pichler313@salzburg.com,Laura,Pichler,Salzburg Media,AT,lead,+43 656 2772258,2025-09-12,true
+1385,julia.fuchs385@donau.com,Julia,Fuchs,Donau Digital,AT,lead,+43 663 4370359,2024-06-12,TRUE
+1341,julia.wagner341@tirol.com,Julia,Wagner,Tirol Retail,AT,customer,+43 679 3402902,2026-06-23,false
+1241,laura.hofer241@berlin.com,Laura,Hofer,Berlin Apps,DE,marketingqualifiedlead,+43 654 9863176,2025-06-22,true
+1105,sophie.gruber105@kaernten.com,Sophie,Gruber,Kärnten Foods,AT,opportunity,+43 689 2993318,2025-10-11,true
+5340,laura.berger340@muenchen.com,Laura,Berger,München Data,DE,lead,,2026-10-01,true
+5124,hannah.fischer124@berlin.com,Hannah,Fischer,Berlin Apps,DE,lead,,2026-11-10,true
+1098,mia.mayer98@muenchen.com,Mia,Mayer,München Data,DE,marketingqualifiedlead,+43 679 3055576,2024-09-23,false
+1025, felix.mayer25@wiener.com ,Felix,Mayer,Wiener Logistik,AT,lead,+43 687 9164342,2026-07-17,TRUE
+1239,felix.weber239@graz.com,Felix,Weber,Graz Tech,AT,opportunity,+43 699 1450038,2026-03-01,TRUE
+1244,noah.mayer244@hamburg.com,Noah,Mayer,Hamburg Shop,DE,lead,+43 675 9499515,2026-02-15,
+1198,MAX.MAYER198@KAERNTEN.COM,Max,Mayer,Kärnten Foods,AT,marketingqualifiedlead,+43 682 9703982,2024-08-17,
+1139,hannah.fuchs139@salzburg.com,Hannah,Fuchs,Salzburg Media,AT,customer,,2026-08-09,yes
+1159,julia.steiner159@muenchen.com,Julia,Steiner,München Data,DE,customer,+43 665 6395804,2026-03-07,yes
+1118,sarah.moser118@zuerich.com,Sarah,Moser,Zürich Finance,CH,marketingqualifiedlead,+43 696 5587856,2025-12-21,
+1086,julia.huber86@wiener.com,Julia,Huber,Wiener Logistik,AT,lead,+43 683 7891998,2026-09-04,
+1191,lena.moser191@donau.com,Lena,Moser,Donau Digital,AT,customer,+43 675 7123944,2025-03-31,
+1160,mia.leitner160@linz.com,Mia,Leitner,Linz Software,AT,opportunity,+43 682 9342928,2025-07-21,yes
+1120,lukas.wagner120@zuerich.com,Lukas,Wagner,Zürich Finance,CH,subscriber,+43 697 9037616,2024-11-09,
+1150,mia.moser150@salzburg.com,Mia,Moser,Salzburg Media,AT,customer,+43 688 6379867,2026-03-16,false
+1389,HANNAH.LEITNER389@ZUERICH.COM,Hannah,Leitner,Zürich Finance,CH,subscriber,+43 660 5808610,2026-06-15,false
+1076,lukas.mueller76@alpina.com,Lukas,Müller,Alpina GmbH,,customer,,2024-06-24,TRUE
+1218,laura.fuchs218@wiener.com,Laura,Fuchs,Wiener Logistik,AT,lead,,2025-08-07,true
+1049,paul.moser49@wiener.com,Paul,Moser,Wiener Logistik,,customer,+43 696 8342941,2024-07-12,false
+1103,laura.eder103@wiener.com,Laura,Eder,Wiener Logistik,AT,opportunity,+43 666 7136730,2026-01-22,TRUE
+1178,noah.mayer178@donau.com,Noah,Mayer,Donau Digital,Österreich,customer,+43 672 1900876,2024-08-23,true
+1189,sophie.pichler189@wiener.com,Sophie,Pichler,Wiener Logistik,AT,lead,+43 688 3283789,2025-08-17,
+1136,jonas.hofer136@wiener.com,Jonas,Hofer,Wiener Logistik,AT,marketingqualifiedlead,+43 684 4664338,2025-10-24,
+1340,laura.berger340@muenchen.com,Laura,Berger,München Data,DE,lead,+43 676 1907009,2025-06-16,false
+1366,julia.hofer366@alpina.com,Julia,Hofer,Alpina GmbH,AT,customer,,2026-07-18,true
+1267,leon.mueller267@donau.com,Leon,Müller,Donau Digital,AT,marketingqualifiedlead,+43 699 4483557,2025-08-07,yes
+1119,laura.weber119@salzburg.com,Laura,Weber,Salzburg Media,AT,opportunity,+43 672 3457461,2024-12-18,TRUE
+1143,elias.eder143@zuerich.com,Elias,Eder,Zürich Finance,Österreich,customer,+43 674 7302286,2025-10-23,TRUE
+1219,tobias.mueller219@wiener.com,Tobias,Müller,Wiener Logistik,AT,customer,+43 694 6882609,2024-09-07,
+1084,jonas.steiner84@linz.com,Jonas,Steiner,Linz Software,AT,lead,,2026-03-26,true
+1390,max.mueller390@wiener.com,Max,Müller,Wiener Logistik,AT,subscriber,,2024-07-04,TRUE
+1001,david.gruber1@hamburg.com,David,Gruber,Hamburg Shop,,customer,+43 691 7017548,2026-08-01,false
+1395,noah.fischer395@muenchen.com,Noah,Fischer,München Data,DE,customer,+43 668 8529864,2024-10-15,true
+1116,noah.pichler116@salzburg.com,Noah,Pichler,Salzburg Media,AT,marketingqualifiedlead,+43 693 5435261,2026-05-17,false
+1301,elias.fischer301@tirol.com,Elias,Fischer,Tirol Retail,Austria,subscriber,+43 681 3576811,2026-03-12,yes
+1179,hannah.pichler179@kaernten.com,Hannah,Pichler,Kärnten Foods,,customer,+43 699 6475691,2025-11-27,yes
+1062,elias.schmid62@berlin.com,Elias,Schmid,Berlin Apps,DE,marketingqualifiedlead,,2025-02-19,
+1182,HANNAH.STEINER182@HAMBURG.COM,Hannah,Steiner,Hamburg Shop,DE,lead,+43 673 5525929,2025-11-06,true
+1287,lena.hofer287@wiener.com,Lena,Hofer,Wiener Logistik,AT,opportunity,,2024-06-27,yes
+1358,paul.steiner358@donau.com,Paul,Steiner,Donau Digital,Austria,opportunity,+43 699 9584991,2024-07-08,TRUE
+1296,mia.gruber296@zuerich.com,Mia,Gruber,Zürich Finance,Austria,customer,+43 660 8571346,2024-08-25,TRUE
+1273,julia.schmid273@kaernten.com,Julia,Schmid,Kärnten Foods,at,marketingqualifiedlead,+43 671 3055673,2025-01-18,true
+1293,sophie.huber293@linz.com,Sophie,Huber,Linz Software,AT,customer,+43 692 6632941,2026-05-23,TRUE
+1221,anna.leitner221@muenchen.com,Anna,Leitner,München Data,DE,opportunity,+43 668 5854206,2026-01-27,
+1278,sophie.steiner278@graz.com,Sophie,Steiner,Graz Tech,AT,opportunity,+43 682 6395626,2025-07-07,false
+1322,hannah.pichler322@linz.com,Hannah,Pichler,Linz Software,AT,customer,+43 679 9474614,2026-09-20,true
+9002,,Laura,Wagner,München Data,AT,subscriber,,2026-11-20,
+1023,ELIAS.MOSER23@ZUERICH.COM,Elias,Moser,Zürich Finance,CH,subscriber,,2025-03-10,true
+1013,julia.mueller13@tirol.com,Julia,Müller,Tirol Retail,AT,customer,+43 676 6686328,2024-11-02,yes
+1078,JONAS.MOSER78@GRAZ.COM,Jonas,Moser,Graz Tech,AT,marketingqualifiedlead,,2025-10-26,TRUE
+1193,noah.schmid193@linz.com,Noah,Schmid,Linz Software,AT,lead,+43 654 7864256,2024-11-15,false
+5229,max.weber229@donau.com,Max,Weber,Donau Digital,AT,lead,,2026-11-15,true
+1176,jonas.steiner176@hamburg.com,Jonas,Steiner,Hamburg Shop,DE,customer,+43 695 7682298,2026-10-25,TRUE
+1228,emma.berger228@alpina.com,Emma,Berger,Alpina GmbH,at,lead,,2024-08-25,true
+1209,julia.hofer209@linz.com,Julia,Hofer,Linz Software,AT,lead,+43 689 2421902,2025-02-16,TRUE
+1227,max.fuchs227@donau.com,Max,Fuchs,Donau Digital,AT,lead,+43 671 3191007,2024-07-19,yes
+1111,noah.leitner111@muenchen.com,Noah,Leitner,München Data,DE,marketingqualifiedlead,+43 699 4817541,2025-03-09,
+1154,sarah.berger154@zuerich.com,Sarah,Berger,Zürich Finance,CH,customer,+43 653 7923579,2026-01-07,
+1026,hannah.eder26@salzburg.com,Hannah,Eder,Salzburg Media,AT,lead,,2026-09-25,false
+1315,ANNA.MAYER315@HAMBURG.COM,Anna,Mayer,Hamburg Shop,,customer,+43 659 7739741,2025-04-04,false
+1014,elias.hofer14@alpina.com,Elias,Hofer,Alpina GmbH,AT,customer,+43 666 7279729,2025-09-11,yes
+1034,lena.mayer34@hamburg.com,Lena,Mayer,Hamburg Shop,DE,customer,+43 661 9289908,2026-05-17,
+1099,tobias.huber99@muenchen.com,Tobias,Huber,München Data,DE,subscriber,+43 689 8015136,2026-06-19,false
+1286,david.mayer286@zuerich.com,David,Mayer,Zürich Finance,Österreich,lead,+43 670 1999183,2025-02-20,true
+1261,lukas.huber261@berlin.com,Lukas,Huber,Berlin Apps,at,lead,+43 650 6620658,2026-10-17,TRUE
+1018,marie.wagner18@alpina.com,Marie,Wagner,Alpina GmbH,AT,lead,+43 672 7166651,2026-04-07,TRUE
+1236,hannah.mayer236@kaernten.com,Hannah,Mayer,Kärnten Foods,AT,lead,,2025-01-14,yes
+1088,laura.schmid88@salzburg.com,Laura,Schmid,Salzburg Media,AT,lead,+43 687 4052834,2025-11-23,false
+1256,marie.weber256@salzburg.com,Marie,Weber,Salzburg Media,AT,lead,+43 667 2306728,2026-03-26,true
+1222,julia.eder222@hamburg.com,Julia,Eder,Hamburg Shop,DE,customer,+43 676 1994652,2024-12-15,false
+1131,david.fuchs131@berlin.com,David,Fuchs,Berlin Apps,DE,marketingqualifiedlead,+43 656 4100114,2024-07-17,yes
+5343,leon.huber343@muenchen.com,Leon,Huber,München Data,DE,lead,,2026-10-03,true
+1037,JULIA.FUCHS37@GRAZ.COM,Julia,Fuchs,Graz Tech,AT,marketingqualifiedlead,+43 668 2287332,2025-12-28,true
+1326,PAUL.LEITNER326@MUENCHEN.COM,Paul,Leitner,München Data,DE,marketingqualifiedlead,+43 699 1149283,2025-01-12,false
+1254, marie.berger254@donau.com ,Marie,Berger,Donau Digital,AT,customer,+43 650 1738833,2025-04-02,true
+1371,lena.mueller371@zuerich.com,Lena,Müller,Zürich Finance,CH,lead,+43 685 7352484,2026-03-09,false
+1368,leon.leitner368@graz.com,Leon,Leitner,Graz Tech,AT,opportunity,,2025-05-28,false
+1272,max.mayer272@berlin.com,Max,Mayer,Berlin Apps,Austria,customer,+43 666 2258076,2024-12-08,false
+1275,mia.huber275@muenchen.com,Mia,Huber,München Data,Österreich,marketingqualifiedlead,+43 678 3493621,2026-05-18,TRUE
+1299,felix.fischer299@zuerich.com,Felix,Fischer,Zürich Finance,CH,customer,+43 688 8284673,2025-07-04,true
+1378,laura.weber378@salzburg.com,Laura,Weber,Salzburg Media,AT,customer,,2024-07-22,false
+1363,david.mayer363@linz.com,David,Mayer,Linz Software,AT,marketingqualifiedlead,,2024-08-13,true
+1005,max.huber5@alpina.com,Max,Huber,Alpina GmbH,AT,opportunity,,2026-06-30,false
+5114,DAVID.PICHLER114@SALZBURG.COM,David,Pichler,Salzburg Media,AT,lead,,2026-10-04,true
+1205,max.pichler205@kaernten.com,Max,Pichler,Kärnten Foods,Österreich,customer,+43 677 7523581,2026-10-12,false
+1206,felix.huber206@salzburg.com,Felix,Huber,Salzburg Media,AT,customer,,2026-01-29,
+1269,mia.huber269@wiener.com,Mia,Huber,Wiener Logistik,AT,subscriber,+43 682 1821255,2026-06-12,TRUE
+1067,lukas.mayer67@donau.com,Lukas,Mayer,Donau Digital,AT,lead,+43 679 1620485,2025-02-02,true
+1253,laura.mayer253@donau.com,Laura,Mayer,Donau Digital,AT,subscriber,,2025-11-07,true
+1015, hannah.mueller15@linz.com ,Hannah,Müller,Linz Software,AT,subscriber,+43 697 7251976,2026-09-03,
+1387,tobias.berger387@muenchen.com,Tobias,Berger,München Data,DE,lead,+43 686 8004117,2024-11-13,
+1164,hannah.schmid164@zuerich.com,Hannah,Schmid,Zürich Finance,CH,customer,+43 697 9230828,2026-02-20,TRUE
+1372,lukas.leitner372@kaernten.com,Lukas,Leitner,Kärnten Foods,AT,marketingqualifiedlead,+43 681 8500558,2026-08-22,yes
+1384,elias.hofer384@muenchen.com,Elias,Hofer,München Data,DE,marketingqualifiedlead,+43 694 9594877,2026-01-13,
+9003,,Jonas,Hofer,Linz Software,AT,subscriber,,2026-11-20,
+1171,tobias.wagner171@kaernten.com,Tobias,Wagner,Kärnten Foods,AT,lead,+43 655 7258766,2025-05-20,yes
+1245,leon.weber245@kaernten.com,Leon,Weber,Kärnten Foods,AT,marketingqualifiedlead,,2024-09-16,
+1147,david.fischer147@tirol.com,David,Fischer,Tirol Retail,AT,customer,,2025-02-19,true
+5178,noah.mayer178@donau.com,Noah,Mayer,Donau Digital,AT,lead,,2026-10-09,true
+1234, max.hofer234@tirol.com ,Max,Hofer,Tirol Retail,AT,lead,+43 656 6257165,2026-08-30,TRUE
+1063,hannah.mueller63@graz.com,Hannah,Müller,Graz Tech,AT,subscriber,+43 682 1341153,2025-11-06,yes
+1265,leon.schmid265@tirol.com,Leon,Schmid,Tirol Retail,AT,lead,+43 675 6473593,2026-03-13,TRUE
+1106,tobias.mueller106@donau.com,Tobias,Müller,Donau Digital,AT,marketingqualifiedlead,+43 673 3420404,2025-10-03,
+1166,felix.wagner166@salzburg.com,Felix,Wagner,Salzburg Media,AT,subscriber,+43 692 1813936,2025-05-23,yes
+1297,laura.huber297@wiener.com,Laura,Huber,Wiener Logistik,AT,lead,,2026-10-21,yes
+1391,lukas.huber391@salzburg.com,Lukas,Huber,Salzburg Media,AT,marketingqualifiedlead,+43 685 4763253,2024-07-30,
+1054,jonas.huber54@graz.com,Jonas,Huber,Graz Tech,Österreich,customer,+43 659 8339571,2026-08-17,yes
+1175,anna.mueller175@linz.com,Anna,Müller,Linz Software,AT,lead,+43 667 1552000,2025-07-12,TRUE
+1264,mia.leitner264@kaernten.com,Mia,Leitner,Kärnten Foods,AT,subscriber,+43 654 2044933,2025-03-26,false
+1173,julia.weber173@linz.com,Julia,Weber,Linz Software,AT,marketingqualifiedlead,+43 655 9386232,2025-04-24,TRUE
+1376, marie.pichler376@berlin.com ,Marie,Pichler,Berlin Apps,DE,marketingqualifiedlead,+43 650 6727022,2024-11-07,TRUE
+1030,LAURA.WAGNER30@GRAZ.COM,Laura,Wagner,Graz Tech,AT,lead,+43 689 8719145,2026-01-18,TRUE
+1364,mia.fuchs364@muenchen.com,Mia,Fuchs,München Data,DE,lead,+43 686 8351152,2024-06-29,yes
+1107,NOAH.MOSER107@BERLIN.COM,Noah,Moser,Berlin Apps,DE,opportunity,,2025-09-25,yes
+1194,lukas.moser194@linz.com,Lukas,Moser,Linz Software,AT,lead,,2025-01-31,yes
+1307,sarah.mueller307@linz.com,Sarah,Müller,Linz Software,AT,opportunity,+43 680 4953417,2024-07-25,true
+1031, mia.berger31@graz.com ,Mia,Berger,Graz Tech,,marketingqualifiedlead,+43 675 9790632,2026-08-12,TRUE
+9004,,Julia,Schmid,Zürich Finance,AT,subscriber,,2026-11-20,
+1240,elias.hofer240@tirol.com,Elias,Hofer,Tirol Retail,AT,opportunity,+43 668 1915518,2026-04-14,false
+1041,sophie.eder41@linz.com,Sophie,Eder,Linz Software,AT,opportunity,+43 668 7499771,2025-05-23,TRUE
+1048,felix.mueller48@zuerich.com,Felix,Müller,Zürich Finance,CH,customer,+43 688 7320310,2026-10-03,false
+1321,leon.weber321@graz.com,Leon,Weber,Graz Tech,Austria,lead,,2026-10-12,yes
+5386,jonas.weber386@alpina.com,Jonas,Weber,Alpina GmbH,AT,lead,,2026-11-13,true
+1270,LENA.LEITNER270@DONAU.COM,Lena,Leitner,Donau Digital,Austria,customer,+43 678 5191831,2024-07-24,false
+1165,marie.weber165@hamburg.com,Marie,Weber,Hamburg Shop,DE,lead,,2026-05-21,true
+1132,MAX.PICHLER132@GRAZ.COM,Max,Pichler,Graz Tech,AT,customer,+43 678 5479421,2025-12-14,TRUE
+1211,anna.huber211@tirol.com,Anna,Huber,Tirol Retail,AT,opportunity,+43 684 3906397,2026-06-22,yes
+1356,hannah.hofer356@kaernten.com,Hannah,Hofer,Kärnten Foods,at,opportunity,+43 668 3690622,2024-07-12,false
+1043,laura.gruber43@zuerich.com,Laura,Gruber,Zürich Finance,Österreich,customer,+43 659 6592886,2026-02-25,TRUE
+1396,lena.fischer396@zuerich.com,Lena,Fischer,Zürich Finance,,customer,,2026-05-03,
+1349,sarah.huber349@salzburg.com,Sarah,Huber,Salzburg Media,AT,customer,+43 664 4763487,2026-05-26,false
+1343,leon.huber343@muenchen.com,Leon,Huber,München Data,DE,customer,,2024-09-22,true
+1002,laura.mayer2@graz.com,Laura,Mayer,Graz Tech,AT,customer,,2026-07-08,
+5170,LUKAS.MAYER170@KAERNTEN.COM,Lukas,Mayer,Kärnten Foods,AT,lead,,2026-09-29,true
+1124,hannah.fischer124@berlin.com,Hannah,Fischer,Berlin Apps,DE,customer,+43 691 4346315,2025-09-20,TRUE
+1252,hannah.hofer252@salzburg.com,Hannah,Hofer,Salzburg Media,AT,opportunity,+43 690 2293020,2026-02-05,
+1089,max.weber89@wiener.com,Max,Weber,Wiener Logistik,AT,opportunity,+43 683 3567173,2025-08-24,false
+1091,lukas.huber91@hamburg.com,Lukas,Huber,Hamburg Shop,DE,customer,,2026-04-23,
+1104,paul.schmid104@tirol.com,Paul,Schmid,Tirol Retail,AT,marketingqualifiedlead,,2026-09-25,true
+1210, laura.wagner210@kaernten.com ,Laura,Wagner,Kärnten Foods,AT,lead,+43 659 9570219,2026-07-13,
+1058,leon.steiner58@salzburg.com,Leon,Steiner,Salzburg Media,AT,customer,,2025-08-08,false
+1215,lena.mayer215@wiener.com,Lena,Mayer,Wiener Logistik,AT,subscriber,+43 699 8672579,2026-01-15,yes
+1065,anna.mayer65@muenchen.com,Anna,Mayer,München Data,DE,customer,+43 697 6578736,2026-03-09,TRUE
+1399,elias.moser399@kaernten.com,Elias,Moser,Kärnten Foods,AT,customer,+43 672 2222736,2024-06-30,TRUE
+1020,jonas.mueller20@linz.com,Jonas,Müller,Linz Software,Österreich,lead,+43 671 6889195,2026-10-12,
+1216,leon.mueller216@muenchen.com,Leon,Müller,München Data,DE,opportunity,+43 684 7154919,2025-04-27,true
+1151,lukas.fischer151@alpina.com,Lukas,Fischer,Alpina GmbH,AT,opportunity,+43 685 3938247,2025-01-03,yes
+1094,emma.steiner94@alpina.com,Emma,Steiner,Alpina GmbH,AT,opportunity,,2024-09-16,
+1217,marie.schmid217@hamburg.com,Marie,Schmid,Hamburg Shop,DE,customer,+43 656 5152891,2024-09-23,true
+1168,jonas.leitner168@graz.com,Jonas,Leitner,Graz Tech,at,customer,+43 680 9184838,2026-09-10,true
+1097,jonas.eder97@donau.com,Jonas,Eder,Donau Digital,AT,lead,+43 670 6794356,2026-04-16,false
+5110,PAUL.STEINER110@KAERNTEN.COM,Paul,Steiner,Kärnten Foods,AT,lead,,2026-09-22,true
+1333,leon.eder333@linz.com,Leon,Eder,Linz Software,AT,subscriber,+43 676 7788043,2024-11-02,true
+1140,jonas.mayer140@alpina.com,Jonas,Mayer,Alpina GmbH,AT,opportunity,+43 669 1365247,2025-07-31,true
+1397,david.weber397@muenchen.com,David,Weber,München Data,DE,lead,+43 671 8823741,2026-02-13,false
+1328,hannah.weber328@tirol.com,Hannah,Weber,Tirol Retail,AT,customer,+43 674 6850369,2024-11-11,false
+1190,jonas.eder190@hamburg.com,Jonas,Eder,Hamburg Shop,DE,lead,+43 670 5889688,2024-11-29,yes
+1214,marie.gruber214@muenchen.com,Marie,Gruber,München Data,DE,customer,,2025-09-11,false
+1071,lena.weber71@graz.com,Lena,Weber,Graz Tech,AT,customer,+43 683 5474830,2025-11-28,yes
+1213,lukas.gruber213@graz.com,Lukas,Gruber,Graz Tech,AT,lead,+43 691 9304216,2026-06-24,yes
+5329,SARAH.EDER329@KAERNTEN.COM,Sarah,Eder,Kärnten Foods,AT,lead,,2026-10-05,true
+1348,paul.gruber348@alpina.com,Paul,Gruber,Alpina GmbH,AT,lead,+43 671 9223833,2025-05-23,false
+1181,tobias.fischer181@berlin.com,Tobias,Fischer,Berlin Apps,DE,subscriber,+43 690 3588336,2024-11-10,TRUE
+1027,noah.mayer27@zuerich.com,Noah,Mayer,Zürich Finance,CH,lead,+43 650 9344741,2024-09-16,false
+1362,marie.eder362@kaernten.com,Marie,Eder,Kärnten Foods,AT,customer,+43 679 5560602,2025-10-25,yes
+1167,emma.berger167@donau.com,Emma,Berger,Donau Digital,AT,customer,+43 650 4669507,2026-06-23,TRUE
+1375,sarah.fischer375@wiener.com,Sarah,Fischer,Wiener Logistik,AT,subscriber,+43 685 8937865,2024-07-18,TRUE
+1012,sarah.mueller12@donau.com,Sarah,Müller,Donau Digital,AT,lead,+43 694 2919549,2025-05-16,
+1226,lukas.fuchs226@berlin.com,Lukas,Fuchs,Berlin Apps,DE,customer,+43 654 9966154,2024-10-23,yes
+1117,paul.moser117@hamburg.com,Paul,Moser,Hamburg Shop,DE,lead,+43 669 5848684,2026-03-03,yes
+1235,jonas.wagner235@salzburg.com,Jonas,Wagner,Salzburg Media,Austria,marketingqualifiedlead,+43 691 3396676,2026-06-23,
+1335,lena.berger335@donau.com,Lena,Berger,Donau Digital,AT,opportunity,+43 692 7014583,2024-12-08,false
+1330,sarah.moser330@hamburg.com,Sarah,Moser,Hamburg Shop,DE,opportunity,+43 680 2071008,2025-01-17,TRUE
+1355, mia.pichler355@graz.com ,Mia,Pichler,Graz Tech,AT,lead,,2026-01-25,TRUE
+5275,MIA.HUBER275@MUENCHEN.COM,Mia,Huber,München Data,DE,lead,,2026-11-17,true
+1233,NOAH.WEBER233@KAERNTEN.COM,Noah,Weber,Kärnten Foods,AT,marketingqualifiedlead,+43 657 8085252,2024-12-14,yes
+1133,FELIX.STEINER133@LINZ.COM,Felix,Steiner,Linz Software,Austria,customer,+43 694 4964499,2025-03-24,yes
+1053,david.fuchs53@salzburg.com,David,Fuchs,Salzburg Media,AT,marketingqualifiedlead,+43 695 9655523,2025-01-23,TRUE
+1172,max.moser172@hamburg.com,Max,Moser,Hamburg Shop,at,lead,+43 655 1531577,2025-04-11,yes
+1255,noah.steiner255@graz.com,Noah,Steiner,Graz Tech,AT,subscriber,+43 661 1593302,2026-03-05,yes
+1251,noah.berger251@tirol.com,Noah,Berger,Tirol Retail,AT,customer,+43 699 1492516,2024-10-04,yes
+1361,laura.schmid361@salzburg.com,Laura,Schmid,Salzburg Media,AT,lead,+43 678 5501484,2024-06-21,true
+1068,LUKAS.BERGER68@DONAU.COM,Lukas,Berger,Donau Digital,AT,lead,+43 682 7681090,2024-08-22,
+1017,TOBIAS.FUCHS17@MUENCHEN.COM,Tobias,Fuchs,München Data,DE,customer,+43 669 6899644,2024-06-05,
+1060,noah.moser60@hamburg.com,Noah,Moser,Hamburg Shop,DE,lead,+43 654 2859886,2026-09-23,yes
+1125,ANNA.MUELLER125@DONAU.COM,Anna,Müller,Donau Digital,AT,lead,+43 691 4896008,2025-12-17,true
+1195,julia.gruber195@muenchen.com,Julia,Gruber,München Data,DE,marketingqualifiedlead,+43 684 9499549,2026-08-27,yes
+1057,LENA.PICHLER57@ZUERICH.COM,Lena,Pichler,Zürich Finance,CH,lead,+43 680 3328554,2024-08-22,yes
+1011,laura.pichler11@graz.com,Laura,Pichler,Graz Tech,AT,lead,+43 695 6455706,2026-09-04,
+1303, sarah.fischer303@hamburg.com ,Sarah,Fischer,Hamburg Shop,DE,marketingqualifiedlead,+43 680 9205682,2026-08-19,TRUE
+1248,jonas.leitner248@zuerich.com,Jonas,Leitner,Zürich Finance,CH,lead,,2026-09-12,true
+1075,max.schmid75@hamburg.com,Max,Schmid,Hamburg Shop,DE,customer,+43 697 3684131,2026-08-26,false
+1092,sarah.huber92@alpina.com,Sarah,Huber,Alpina GmbH,AT,opportunity,+43 659 3872269,2026-08-07,
+1082,hannah.mueller82@alpina.com,Hannah,Müller,Alpina GmbH,AT,lead,+43 693 6361793,2025-08-05,true
+1304,leon.leitner304@zuerich.com,Leon,Leitner,Zürich Finance,CH,customer,+43 674 7197531,2026-08-09,true
+1295,sophie.mayer295@zuerich.com,Sophie,Mayer,Zürich Finance,CH,customer,+43 684 7297287,2026-05-24,yes
+1085,leon.weber85@graz.com,Leon,Weber,Graz Tech,AT,opportunity,+43 685 3177199,2025-11-06,true
+1123,laura.steiner123@hamburg.com,Laura,Steiner,Hamburg Shop,DE,marketingqualifiedlead,,2024-11-06,false
+1394,hannah.fuchs394@zuerich.com,Hannah,Fuchs,Zürich Finance,CH,customer,+43 664 7169672,2025-02-13,
+5317,ANNA.FISCHER317@DONAU.COM,Anna,Fischer,Donau Digital,AT,lead,,2026-10-01,true
+1319,david.pichler319@kaernten.com,David,Pichler,Kärnten Foods,AT,marketingqualifiedlead,+43 673 1942977,2024-07-20,false
+1204,mia.gruber204@donau.com,Mia,Gruber,Donau Digital,AT,customer,,2026-03-18,yes
+1047,anna.hofer47@berlin.com,Anna,Hofer,Berlin Apps,DE,subscriber,,2026-06-05,
+1262,paul.pichler262@zuerich.com,Paul,Pichler,Zürich Finance,CH,lead,+43 653 3388630,2026-07-27,true
+1257,MIA.LEITNER257@DONAU.COM,Mia,Leitner,Donau Digital,AT,customer,,2025-06-14,true
+1238,anna.weber238@tirol.com,Anna,Weber,Tirol Retail,AT,customer,+43 658 5157165,2025-03-17,true
+1308,emma.gruber308@zuerich.com,Emma,Gruber,Zürich Finance,CH,customer,+43 683 3473761,2025-10-02,yes
+1346,sophie.fischer346@donau.com,Sophie,Fischer,Donau Digital,AT,customer,,2026-03-24,
+1115,david.mueller115@hamburg.com,David,Müller,Hamburg Shop,DE,lead,+43 692 9025733,2024-11-18,TRUE
+1393,jonas.pichler393@linz.com,Jonas,Pichler,Linz Software,,customer,+43 685 1902651,2025-09-10,false
+1188,sarah.berger188@berlin.com,Sarah,Berger,Berlin Apps,DE,lead,+43 671 7373495,2025-07-30,TRUE
+1077,JULIA.BERGER77@DONAU.COM,Julia,Berger,Donau Digital,AT,customer,,2025-10-14,TRUE
+1242,anna.moser242@donau.com,Anna,Moser,Donau Digital,AT,customer,+43 686 8060918,2025-11-06,false
+1277,marie.hofer277@zuerich.com,Marie,Hofer,Zürich Finance,CH,lead,+43 690 1327658,2025-09-07,TRUE
+1279,felix.wagner279@wiener.com,Felix,Wagner,Wiener Logistik,at,lead,+43 699 5713268,2026-10-15,
+1134,anna.steiner134@hamburg.com,Anna,Steiner,Hamburg Shop,DE,lead,+43 695 6217344,2025-12-31,TRUE
+1323,marie.pichler323@donau.com,Marie,Pichler,Donau Digital,AT,subscriber,+43 661 8962169,2024-12-13,TRUE
+1019,jonas.leitner19@donau.com,Jonas,Leitner,Donau Digital,AT,lead,+43 699 1440466,2025-04-02,TRUE
+1367,mia.huber367@muenchen.com,Mia,Huber,München Data,DE,customer,+43 696 4757843,2024-11-19,TRUE
+1208,hannah.berger208@tirol.com,Hannah,Berger,Tirol Retail,AT,customer,+43 675 2916496,2025-05-19,yes
+1400,hannah.mayer400@tirol.com,Hannah,Mayer,Tirol Retail,AT,lead,,2025-05-21,yes
+1260,anna.pichler260@salzburg.com,Anna,Pichler,Salzburg Media,AT,customer,+43 684 5112546,2025-06-23,yes
+1010,felix.fischer10@tirol.com,Felix,Fischer,Tirol Retail,AT,customer,+43 654 2355439,2025-08-31,false
+1039,lukas.mueller39@wiener.com,Lukas,Müller,Wiener Logistik,AT,lead,+43 653 8558523,2025-01-12,TRUE
+1040,felix.fischer40@muenchen.com,Felix,Fischer,München Data,DE,subscriber,,2024-11-09,yes
+1135,sarah.fischer135@zuerich.com,Sarah,Fischer,Zürich Finance,CH,customer,,2025-10-30,
+1101,mia.berger101@salzburg.com,Mia,Berger,Salzburg Media,AT,marketingqualifiedlead,,2025-07-20,
+1373, lukas.fuchs373@hamburg.com ,Lukas,Fuchs,Hamburg Shop,DE,customer,+43 685 1002847,2024-10-08,
+1072,leon.fischer72@graz.com,Leon,Fischer,Graz Tech,AT,marketingqualifiedlead,,2026-08-22,true
+1144,noah.berger144@alpina.com,Noah,Berger,Alpina GmbH,AT,lead,+43 696 4736121,2026-07-12,true
+1042,tobias.schmid42@berlin.com,Tobias,Schmid,Berlin Apps,at,opportunity,+43 654 6531293,2024-12-15,TRUE
+1090,marie.leitner90@graz.com,Marie,Leitner,Graz Tech,AT,customer,+43 683 5765539,2025-12-15,TRUE
+1056,leon.wagner56@berlin.com,Leon,Wagner,Berlin Apps,DE,lead,,2025-10-23,TRUE
+1283,paul.schmid283@donau.com,Paul,Schmid,Donau Digital,AT,customer,+43 695 6900247,2024-08-07,
+5279,felix.wagner279@wiener.com,Felix,Wagner,Wiener Logistik,AT,lead,,2026-10-11,true
+1324,laura.fischer324@tirol.com,Laura,Fischer,Tirol Retail,AT,lead,+43 694 2516524,2025-11-23,yes
+5272,max.mayer272@berlin.com,Max,Mayer,Berlin Apps,DE,lead,,2026-11-19,true
+1229,max.weber229@donau.com,Max,Weber,Donau Digital,AT,customer,+43 677 4394336,2026-07-06,false
+1350,elias.fuchs350@linz.com,Elias,Fuchs,Linz Software,AT,customer,,2026-04-08,true
+1246,anna.wagner246@salzburg.com,Anna,Wagner,Salzburg Media,AT,lead,+43 663 3606795,2026-06-07,yes
+1338,lena.fischer338@zuerich.com,Lena,Fischer,Zürich Finance,CH,customer,+43 673 5371458,2024-10-09,yes
+1069,emma.mayer69@salzburg.com,Emma,Mayer,Salzburg Media,AT,lead,,2025-07-14,true
+1185,leon.mayer185@salzburg.com,Leon,Mayer,Salzburg Media,AT,customer,+43 686 9742683,2024-10-29,yes
+1142,laura.wagner142@salzburg.com,Laura,Wagner,Salzburg Media,AT,customer,+43 661 3272119,2026-09-01,yes
+1224,jonas.mueller224@hamburg.com,Jonas,Müller,Hamburg Shop,DE,lead,+43 690 2561871,2025-02-01,TRUE
+1360,paul.fischer360@hamburg.com,Paul,Fischer,Hamburg Shop,Austria,lead,+43 697 2944497,2024-06-21,true
+1127,mia.pichler127@linz.com,Mia,Pichler,Linz Software,AT,customer,+43 650 6006190,2024-10-05,true
+1161,noah.gruber161@salzburg.com,Noah,Gruber,Salzburg Media,AT,customer,+43 676 1766977,2024-09-22,false
+1377,elias.hofer377@wiener.com,Elias,Hofer,Wiener Logistik,AT,opportunity,,2025-04-29,false
+1087,julia.gruber87@linz.com,Julia,Gruber,Linz Software,AT,lead,,2026-08-27,
+1220,paul.mueller220@muenchen.com,Paul,Müller,München Data,DE,marketingqualifiedlead,+43 663 1995859,2025-02-01,
+1162,paul.moser162@linz.com,Paul,Moser,Linz Software,AT,lead,+43 687 8005797,2024-10-12,false
+1187,PAUL.MAYER187@SALZBURG.COM,Paul,Mayer,Salzburg Media,AT,marketingqualifiedlead,+43 665 9318184,2026-01-08,false
+1353,felix.wagner353@muenchen.com,Felix,Wagner,München Data,DE,customer,+43 692 2694160,2026-04-14,TRUE
+1290,david.schmid290@hamburg.com,David,Schmid,Hamburg Shop,DE,lead,+43 658 3981450,2024-07-29,
+1079,noah.schmid79@wiener.com,Noah,Schmid,Wiener Logistik,AT,lead,,2025-01-14,
+5005,MAX.HUBER5@ALPINA.COM,Max,Huber,Alpina GmbH,AT,lead,,2026-11-13,true
+1370,marie.hofer370@zuerich.com,Marie,Hofer,Zürich Finance,CH,marketingqualifiedlead,,2024-06-24,TRUE
+5288,sophie.huber288@wiener.com,Sophie,Huber,Wiener Logistik,AT,lead,,2026-10-01,true
+1169,marie.pichler169@alpina.com,Marie,Pichler,Alpina GmbH,AT,opportunity,+43 651 9425786,2026-10-24,yes
+1231,hannah.pichler231@linz.com,Hannah,Pichler,Linz Software,AT,customer,+43 669 4928281,2024-12-30,true
+1249,mia.fuchs249@kaernten.com,Mia,Fuchs,Kärnten Foods,Österreich,customer,,2025-12-29,true
+1163,mia.berger163@kaernten.com,Mia,Berger,Kärnten Foods,AT,lead,,2025-12-08,TRUE
+1357,laura.gruber357@kaernten.com,Laura,Gruber,Kärnten Foods,AT,customer,,2024-12-06,true
+1036,mia.fischer36@muenchen.com,Mia,Fischer,München Data,DE,marketingqualifiedlead,+43 667 1942411,2026-06-09,true
+1318,jonas.mueller318@kaernten.com,Jonas,Müller,Kärnten Foods,AT,customer,+43 691 2497984,2024-09-09,false
+1146,mia.hofer146@alpina.com,Mia,Hofer,Alpina GmbH,AT,lead,+43 657 1540516,2026-06-05,yes
+1052,sarah.weber52@alpina.com,Sarah,Weber,Alpina GmbH,AT,opportunity,+43 688 3321942,2025-06-14,true
+1121,max.hofer121@alpina.com,Max,Hofer,Alpina GmbH,AT,customer,,2026-02-06,
+1066,jonas.gruber66@donau.com,Jonas,Gruber,Donau Digital,AT,lead,+43 693 8795078,2025-04-30,yes
+1183,leon.schmid183@salzburg.com,Leon,Schmid,Salzburg Media,Austria,marketingqualifiedlead,+43 656 1440601,2026-05-03,
+1170,lukas.mayer170@kaernten.com,Lukas,Mayer,Kärnten Foods,AT,customer,+43 683 3498085,2024-08-07,
+1250,noah.fuchs250@linz.com,Noah,Fuchs,Linz Software,AT,marketingqualifiedlead,+43 696 5349442,2026-05-27,false
+1298,leon.schmid298@salzburg.com,Leon,Schmid,Salzburg Media,AT,customer,+43 655 6669869,2026-05-30,
+1102,marie.berger102@graz.com,Marie,Berger,Graz Tech,AT,customer,+43 653 5720376,2025-07-30,yes
+1051,emma.gruber51@muenchen.com,Emma,Gruber,München Data,DE,lead,+43 678 8745704,2024-07-08,yes
+1129, elias.huber129@tirol.com ,Elias,Huber,Tirol Retail,AT,lead,,2026-02-04,TRUE
+1035,noah.hofer35@hamburg.com,Noah,Hofer,Hamburg Shop,DE,opportunity,+43 691 6422534,2024-09-23,TRUE
+1354,julia.mayer354@kaernten.com,Julia,Mayer,Kärnten Foods,AT,customer,+43 656 9582968,2025-02-11,true
+5112,emma.gruber112@zuerich.com,Emma,Gruber,Zürich Finance,CH,lead,,2026-10-30,true
+5244,noah.mayer244@hamburg.com,Noah,Mayer,Hamburg Shop,DE,lead,,2026-11-06,true
+1351,lena.mayer351@berlin.com,Lena,Mayer,Berlin Apps,DE,customer,+43 653 1804641,2025-10-22,true
+1365,PAUL.LEITNER365@ALPINA.COM,Paul,Leitner,Alpina GmbH,AT,marketingqualifiedlead,+43 696 3192032,2024-09-04,yes
+1237,mia.eder237@tirol.com,Mia,Eder,Tirol Retail,AT,customer,,2025-02-18,true
+1282,lukas.mayer282@salzburg.com,Lukas,Mayer,Salzburg Media,AT,customer,+43 661 3954473,2025-03-31,TRUE
+1028,sarah.huber28@graz.com,Sarah,Huber,Graz Tech,Austria,marketingqualifiedlead,+43 692 6941939,2026-07-01,yes
+1291,paul.eder291@salzburg.com,Paul,Eder,Salzburg Media,AT,customer,+43 661 6338793,2025-10-06,
+1344,sophie.mayer344@zuerich.com,Sophie,Mayer,Zürich Finance,Österreich,customer,+43 680 7430982,2026-07-01,TRUE
+1093,mia.weber93@berlin.com,Mia,Weber,Berlin Apps,,customer,+43 651 2362693,2025-11-30,false
+1059,emma.fischer59@graz.com,Emma,Fischer,Graz Tech,AT,customer,+43 699 5833542,2025-04-28,true
+1100,sophie.fischer100@zuerich.com,Sophie,Fischer,Zürich Finance,CH,lead,+43 698 3673322,2024-07-30,
+1130,marie.mayer130@zuerich.com,Marie,Mayer,Zürich Finance,CH,lead,+43 686 4240708,2024-11-05,yes
+1316,felix.leitner316@berlin.com,Felix,Leitner,Berlin Apps,DE,customer,+43 651 6668452,2026-09-21,TRUE
+1114,david.pichler114@salzburg.com,David,Pichler,Salzburg Media,AT,marketingqualifiedlead,+43 689 8912226,2026-06-08,true
+1095,emma.wagner95@wiener.com,Emma,Wagner,Wiener Logistik,AT,customer,,2026-01-18,yes
+1083,noah.gruber83@donau.com,Noah,Gruber,Donau Digital,AT,opportunity,+43 695 3920762,2025-04-26,
+1380,sophie.pichler380@graz.com,Sophie,Pichler,Graz Tech,AT,customer,+43 699 8558212,2026-09-24,
+1263,leon.mueller263@alpina.com,Leon,Müller,Alpina GmbH,AT,customer,+43 694 7249378,2026-09-27,true
+1331,jonas.eder331@graz.com,Jonas,Eder,Graz Tech,AT,lead,+43 691 6012883,2025-01-24,
+1212,jonas.wagner212@zuerich.com,Jonas,Wagner,Zürich Finance,CH,lead,+43 653 7023677,2026-01-19,yes
+1109,sophie.mayer109@tirol.com,Sophie,Mayer,Tirol Retail,AT,customer,+43 682 9931180,2024-10-14,
+1177,emma.schmid177@alpina.com,Emma,Schmid,Alpina GmbH,AT,opportunity,+43 693 6565503,2026-05-28,false
+1108,laura.pichler108@tirol.com,Laura,Pichler,Tirol Retail,AT,marketingqualifiedlead,+43 670 6344047,2025-05-28,
+1157,JULIA.LEITNER157@BERLIN.COM,Julia,Leitner,Berlin Apps,DE,subscriber,+43 687 4640933,2025-03-03,TRUE
+1044,david.hofer44@zuerich.com,David,Hofer,Zürich Finance,CH,customer,+43 688 2421349,2025-12-28,yes
+1281,tobias.weber281@salzburg.com,Tobias,Weber,Salzburg Media,AT,customer,,2025-05-13,false
+1276,david.moser276@zuerich.com,David,Moser,Zürich Finance,CH,marketingqualifiedlead,,2025-06-18,false
+1202,FELIX.SCHMID202@WIENER.COM,Felix,Schmid,Wiener Logistik,AT,subscriber,+43 651 6755892,2025-12-19,false
+1306,sophie.berger306@salzburg.com,Sophie,Berger,Salzburg Media,AT,customer,+43 698 4817030,2026-08-15,yes
+1294,SARAH.HOFER294@ALPINA.COM,Sarah,Hofer,Alpina GmbH,at,lead,+43 656 1021494,2026-04-10,yes
+1003,lena.mueller3@zuerich.com,Lena,Müller,Zürich Finance,Österreich,subscriber,+43 686 4442778,2026-10-20,
+1022,elias.steiner22@tirol.com,Elias,Steiner,Tirol Retail,AT,marketingqualifiedlead,+43 696 6442241,2025-10-21,
+1064,jonas.wagner64@tirol.com,Jonas,Wagner,Tirol Retail,AT,customer,+43 651 6991041,2026-09-27,TRUE
+1073,david.mueller73@zuerich.com,David,Müller,Zürich Finance,CH,lead,+43 695 8149041,2026-08-21,yes
+1285,mia.moser285@linz.com,Mia,Moser,Linz Software,AT,subscriber,,2026-08-10,TRUE
+1284,jonas.hofer284@zuerich.com,Jonas,Hofer,Zürich Finance,CH,opportunity,+43 681 6185050,2026-06-18,true
+1006,sophie.moser6@graz.com,Sophie,Moser,Graz Tech,AT,marketingqualifiedlead,+43 651 3923366,2026-10-26,false
+1192,max.fischer192@tirol.com,Max,Fischer,Tirol Retail,AT,opportunity,+43 685 1451577,2026-04-20,yes
+1332,MAX.HUBER332@TIROL.COM,Max,Huber,Tirol Retail,AT,lead,+43 688 7779646,2024-09-18,false
+1374,lena.wagner374@salzburg.com,Lena,Wagner,Salzburg Media,AT,customer,+43 691 8653898,2025-02-15,TRUE
+1347,david.schmid347@wiener.com,David,Schmid,Wiener Logistik,AT,lead,+43 668 8649174,2026-01-01,
+1153,max.wagner153@zuerich.com,Max,Wagner,Zürich Finance,CH,marketingqualifiedlead,+43 698 8944327,2024-11-27,false
+1074,max.fuchs74@linz.com,Max,Fuchs,Linz Software,AT,marketingqualifiedlead,+43 689 8297090,2025-11-16,true
+1325,emma.hofer325@alpina.com,Emma,Hofer,Alpina GmbH,AT,lead,+43 664 4776753,2026-09-21,TRUE
+1152,emma.moser152@tirol.com,Emma,Moser,Tirol Retail,AT,marketingqualifiedlead,+43 692 7394713,2025-04-20,TRUE
+1280,anna.fischer280@kaernten.com,Anna,Fischer,Kärnten Foods,AT,customer,+43 656 5158351,2025-11-09,TRUE
+1201,sarah.eder201@hamburg.com,Sarah,Eder,Hamburg Shop,DE,customer,+43 656 8351204,2025-08-01,yes
+1383,noah.mueller383@kaernten.com,Noah,Müller,Kärnten Foods,AT,customer,+43 688 5164755,2025-02-28,TRUE
+1070,leon.moser70@berlin.com,Leon,Moser,Berlin Apps,DE,customer,+43 677 7711251,2024-06-07,yes
+1113,noah.leitner113@zuerich.com,Noah,Leitner,Zürich Finance,CH,opportunity,,2026-10-09,yes
+9001,,Sophie,Huber,Wiener Logistik,AT,subscriber,,2026-11-20,
+1081,hannah.mayer81@donau.com,Hannah,Mayer,Donau Digital,AT,customer,,2026-01-22,true
+1243,jonas.fischer243@kaernten.com,Jonas,Fischer,Kärnten Foods,AT,marketingqualifiedlead,,2024-09-20,true
+1016,sophie.leitner16@zuerich.com,Sophie,Leitner,Zürich Finance,CH,opportunity,+43 657 7892225,2026-09-10,yes
+1339,LENA.WAGNER339@KAERNTEN.COM,Lena,Wagner,Kärnten Foods,AT,lead,+43 687 2194801,2024-06-22,false
+1203,tobias.gruber203@linz.com,Tobias,Gruber,Linz Software,AT,lead,,2024-10-13,yes
+1196,julia.weber196@alpina.com,Julia,Weber,Alpina GmbH,AT,subscriber,+43 684 2425760,2025-05-03,false
+1225,paul.mueller225@muenchen.com,Paul,Müller,München Data,DE,customer,+43 670 1041491,2024-11-29,true
+1392,leon.mueller392@donau.com,Leon,Müller,Donau Digital,AT,lead,+43 668 1788191,2025-10-08,yes
+1145,david.hofer145@wiener.com,David,Hofer,Wiener Logistik,AT,marketingqualifiedlead,+43 674 4853123,2026-01-09,TRUE
+1045,sarah.mueller45@salzburg.com,Sarah,Müller,Salzburg Media,at,customer,+43 697 9831414,2025-01-21,
+1311,elias.weber311@zuerich.com,Elias,Weber,Zürich Finance,CH,opportunity,+43 654 2460078,2024-07-09,yes
+1155,david.leitner155@berlin.com,David,Leitner,Berlin Apps,DE,lead,,2025-05-17,yes
+1352,max.steiner352@wiener.com,Max,Steiner,Wiener Logistik,AT,customer,+43 685 5240244,2026-09-22,false
+5207,julia.berger207@graz.com,Julia,Berger,Graz Tech,AT,lead,,2026-10-30,true
+1149,emma.mueller149@linz.com,Emma,Müller,Linz Software,AT,lead,+43 653 3351084,2025-08-18,TRUE
+1055,mia.wagner55@donau.com,Mia,Wagner,Donau Digital,AT,customer,+43 673 4955699,2025-11-18,true
+1258,marie.leitner258@graz.com,Marie,Leitner,Graz Tech,at,subscriber,+43 669 6491198,2025-09-26,true
+1184,jonas.hofer184@berlin.com,Jonas,Hofer,Berlin Apps,DE,customer,,2025-03-08,true
+1038,lena.weber38@donau.com,Lena,Weber,Donau Digital,AT,opportunity,+43 697 1688246,2025-02-19,
+1359,hannah.fuchs359@muenchen.com,Hannah,Fuchs,München Data,Österreich,lead,+43 679 1840206,2025-01-20,true
+1024,laura.wagner24@muenchen.com,Laura,Wagner,München Data,DE,marketingqualifiedlead,+43 676 5582979,2026-02-05,
+1300,leon.wagner300@kaernten.com,Leon,Wagner,Kärnten Foods,AT,lead,+43 696 5450404,2025-12-06,TRUE
+1382,julia.gruber382@salzburg.com,Julia,Gruber,Salzburg Media,AT,customer,+43 661 3153888,2025-06-08,
+1388,jonas.wagner388@zuerich.com,Jonas,Wagner,Zürich Finance,CH,customer,,2026-01-22,yes
+1033,hannah.pichler33@salzburg.com,Hannah,Pichler,Salzburg Media,AT,customer,+43 665 2724773,2025-11-16,false
+1317,anna.fischer317@donau.com,Anna,Fischer,Donau Digital,AT,lead,+43 656 4824490,2025-12-27,yes
+1369,tobias.fuchs369@graz.com,Tobias,Fuchs,Graz Tech,Österreich,lead,+43 685 1915467,2025-07-05,
+1329,sarah.eder329@kaernten.com,Sarah,Eder,Kärnten Foods,,lead,+43 687 2716512,2025-07-21,
+1004,noah.wagner4@muenchen.com,Noah,Wagner,München Data,DE,customer,+43 688 1047572,2026-04-03,false
+1274,paul.fischer274@salzburg.com,Paul,Fischer,Salzburg Media,AT,customer,+43 681 1494630,2026-05-22,yes
+1061,paul.eder61@zuerich.com,Paul,Eder,Zürich Finance,CH,opportunity,+43 695 3408819,2025-03-09,true
+1345,paul.mayer345@hamburg.com,Paul,Mayer,Hamburg Shop,DE,customer,+43 651 1069186,2026-10-27,false
+1200,leon.gruber200@linz.com,Leon,Gruber,Linz Software,AT,lead,+43 657 3376915,2025-07-04,TRUE
+1009,hannah.hofer9@alpina.com,Hannah,Hofer,Alpina GmbH,AT,marketingqualifiedlead,,2026-01-06,yes
