@@ -1,6 +1,6 @@
 # Customer 360 & Marketing Automation – HubSpot
 
-[![tests](https://github.com/Moltazim-Data/customer-360-marketing-automation/actions/workflows/tests.yml/badge.svg)](https://github.com/Moltazim-Data/customer-360-marketing-automation/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+[![tests](https://github.com/Moltazim-Data/Customer-360-Marketing-Automation/actions/workflows/tests.yml/badge.svg)](https://github.com/Moltazim-Data/Customer-360-Marketing-Automation/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
 > Practice project for a SaaS company in the DACH market: customer data from **three systems** (CRM, billing, product usage) is cleaned and merged into **one customer view**, segmented in SQL and synced to **HubSpot** to trigger automated renewal and re-activation journeys – refreshed weekly with **n8n**.
 
