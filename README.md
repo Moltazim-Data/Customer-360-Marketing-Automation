@@ -1,5 +1,7 @@
 # Customer 360 & Marketing Automation – HubSpot
 
+[![tests](https://github.com/Moltazim-Data/customer-360-marketing-automation/actions/workflows/tests.yml/badge.svg)](https://github.com/Moltazim-Data/customer-360-marketing-automation/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 > Practice project for a SaaS company in the DACH market: customer data from **three systems** (CRM, billing, product usage) is cleaned and merged into **one customer view**, segmented in SQL and synced to **HubSpot** to trigger automated renewal and re-activation journeys – refreshed weekly with **n8n**.
 
 All data is fictional sample data (reference date 2026-11-20).
@@ -73,6 +75,9 @@ pytest -q
 - **Data quality report on every run**, so problems in the source systems become visible instead of silently fixed.
 
 **Tech:** Python (pandas) · SQL (SQLite, CTEs, window functions) · HubSpot CRM API · n8n · Power BI (DAX) · pytest
+
+## License
+MIT – see [LICENSE](LICENSE). Sample data only.
 
 ---
 
